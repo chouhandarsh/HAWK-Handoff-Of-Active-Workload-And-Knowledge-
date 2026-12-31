@@ -163,13 +163,14 @@ def parameters():
     c = yaml.safe_load((SIM / "kaho_mission_v1/configs/default.yaml").read_text(encoding="utf8"))
     p, b = c["power_w"], c["buildings"]
     kt = load("knowledge_transfer/summary.json")["sizes"]
-    short = json.loads((SIM / "kaho_remaining_validation_v1/configs/scenarios.json").read_text())["short"]["deadline_s"]
+    s = json.loads((SIM / "kaho_remaining_validation_v1/configs/scenarios.json").read_text())
+    short, long = s["short"]["deadline_s"], s["long"]["deadline_s"]
     return cells("Setting", {
         "Area; grids": "2x2 km; 4", "Initial active and reserve UAVs": "4 and 2", "Survey and transit speed": "5 and 10 m/s", "Strip spacing; follow-up time": "80 m; 5 s",
-        "Follow-up density": "48 per km2", "Survey, transit; hover, upload": "150, 180; 150, 160 W", "Battery; endurance": "270 kJ; 30 min", "Landing energy reserve": "20%", "Deadline": "90 min (60 min for certification)", "Knowledge payload": "137.83 KB"},
+        "Follow-up density": "48 per km2", "Survey, transit; hover, upload": "150, 180; 150, 160 W", "Battery; endurance": "270 kJ; 30 min", "Landing energy reserve": "20%", "Deadline": "90 min (short: 60; long: 120)", "Knowledge payload": "137.83 KB"},
         [f"{c['area_m'][0]//1000}x{c['area_m'][1]//1000} km; {c['grid_shape'][0]*c['grid_shape'][1]}", f"{c['initial_active']} and {c['physical_fleet']-c['initial_active']}", f"{c['survey_speed_mps']} and {c['travel_speed_mps']} m/s",
          f"{c['camera_footprint_m'][0]*(1-c['cross_overlap']):.0f} m; {c['observation_dwell_s']} s", f"{b['density_per_km2']*b['followup_probability']:.0f} per km2", f"{p['survey']}, {p['travel']}; {p['hover']}, {p['communication']} W",
-         f"{p['survey']*c['endurance_s']/1000:.0f} kJ; {c['endurance_s']//60} min", f"{100*c['safety_fraction']:.0f}%", f"{c['deadline_s']//60} min ({short//60} min for certification)", f"{kt['payload_bytes']/1000+.0001:.2f} KB"])
+         f"{p['survey']*c['endurance_s']/1000:.0f} kJ; {c['endurance_s']//60} min", f"{100*c['safety_fraction']:.0f}%", f"{c['deadline_s']//60} min (short: {short//60}; long: {long//60})", f"{kt['payload_bytes']/1000+.0001:.2f} KB"])
 
 
 def fleet_requirement():
@@ -337,6 +338,10 @@ def text_numbers():
     add("Cost of the margin (points)", "0.66 [0.55,0.76]", f"{-float(r['gain']):.2f} [{-float(r['high']):.2f},{-float(r['low']):.2f}]")
     r = [r for r in table(F / "retirement_stress/summary.csv") if r["case"] == "return_105" and r["arm"].lower() == "dynamic"][0]
     add("Stress test without margin, 5% error: missions with a violation", "99 of 100", f"{float(r['any_violation_successes']):.0f} of {r['n']}")
+    v = [r for r in table(F / "retirement_stress/sortie_outcomes.csv") if r["arm"] == "Dynamic" and r["case"] in ("return_105", "timeout_600")]
+    low = max(54000 - float(r["remaining_j"]) for r in v if r["case"] == "return_105") / 1000
+    add("The same: largest shortfall of the reserve", "1.1 kJ (0.4%)", f"{low:.1f} kJ ({100 * low / 270:.1f}%)")
+    add("Unexpected wait of 600 s: UAVs that still return", "0", str(sum(r["outcome"] != "depleted" for r in v if r["case"] == "timeout_600")))
     s = {(r["scenario"], r["policy"]): float(r["mean"]) for r in table(T / "summary.csv") if r["metric"] == "survey_completion_pct" and r["mean"]}
     add("Workload at 0.5 Mbps: HAWK, full model, no transfer (Fig. bandwidth)", "94.03%, 40.03%, 94.16%", ", ".join(f"{s['bandwidth_0p5', 'Dynamic-' + k]:.2f}%" for k in ("KAHO", "FullModel", "NoKT")))
     h = [s[f"bandwidth_{b_}", "Dynamic-KAHO"] for b_ in ("0p1", "0p5", "1", "5", "20")] + [s["default", "Dynamic-KAHO"]]

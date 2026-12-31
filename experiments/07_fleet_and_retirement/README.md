@@ -18,7 +18,7 @@ The simple estimate of the fleet size was too small in 1,003 of 1,100 missions, 
 </picture>
 
 A fixed limit of 25% or 30% brings unused energy back to base. A fixed 20% limit gives the same result as the dynamic rule.
-Without a margin, a return flight that costs 5% more than planned breaks the energy reserve in 99 of 100 missions of the stress test. The margin in the paper covers this error, for 0.66 points less work.
+Without a margin, a return flight that costs 5% more than planned breaks the energy reserve in 99 of 100 missions of the stress test, by at most 1.1 kJ. After an unexpected wait of 600 s during the upload, no UAV could return. The margin in the paper covers this error, for 0.66 points less work.
 
 **Supports.** Table V (`tab:parameters`), Table VI (`tab:fleet_requirement`), Fig. 7 (`fig:fleet_reliability`), Fig. 8 (`fig:retirement`) and the Limitations.
 

@@ -167,7 +167,7 @@ Made by `python experiments/rebuild_tables.py --save`. *Paper* is the printed va
 | Setting: Survey, transit; hover, upload | 150, 180; 150, 160 W | 150, 180; 150, 160 W | ok |
 | Setting: Battery; endurance | 270 kJ; 30 min | 270 kJ; 30 min | ok |
 | Setting: Landing energy reserve | 20% | 20% | ok |
-| Setting: Deadline | 90 min (60 min for certification) | 90 min (60 min for certification) | ok |
+| Setting: Deadline | 90 min (short: 60; long: 120) | 90 min (short: 60; long: 120) | ok |
 | Setting: Knowledge payload | 137.83 KB | 137.83 KB | ok |
 
 ## Table: Physical UAVs required for 95% mission completion reliability (tab:fleet_requirement)
@@ -292,6 +292,8 @@ Made by `python experiments/rebuild_tables.py --save`. *Paper* is the printed va
 | With margin, errors up to 20%: missions with a violation | 0 | 0 | ok |
 | Cost of the margin (points) | 0.66 [0.55,0.76] | 0.66 [0.55,0.76] | ok |
 | Stress test without margin, 5% error: missions with a violation | 99 of 100 | 99 of 100 | ok |
+| The same: largest shortfall of the reserve | 1.1 kJ (0.4%) | 1.1 kJ (0.4%) | ok |
+| Unexpected wait of 600 s: UAVs that still return | 0 | 0 | ok |
 | Workload at 0.5 Mbps: HAWK, full model, no transfer (Fig. bandwidth) | 94.03%, 40.03%, 94.16% | 94.03%, 40.03%, 94.16% | ok |
 | HAWK over all link rates | 93.67-94.15% | 93.67-94.15% | ok |
 | Reallocation over static, default and heterogeneous: HAWK (Fig. reallocation) | 8.45, 8.31 | 8.45, 8.31 | ok |
@@ -330,4 +332,4 @@ Made by `python experiments/rebuild_tables.py --save`. *Paper* is the printed va
 | HAWK over no knowledge, relative | 8% | 8% | ok |
 | Real checkpoint size: intervals for DARP, CBBA, no knowledge, DARP with handoff | 1.09-1.24, 1.50-1.65, 1.81-1.90, 0.82-0.89 | 1.09-1.24, 1.50-1.65, 1.81-1.90, 0.82-0.89 | ok |
 
-**277 values equal, 1 known differences, 0 other differences.**
+**279 values equal, 1 known differences, 0 other differences.**

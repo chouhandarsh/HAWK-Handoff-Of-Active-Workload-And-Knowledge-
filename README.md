@@ -137,7 +137,7 @@ You need the datasets only to repeat the detector experiments. We do not share t
 - **xBD:** adaptation gains less than one point there, so a handoff cannot save much.
 - **Score:** it recognises knowledge from the same conditions. It does not reliably rank knowledge from other conditions. The rejection threshold was not tested in missions.
 - **Mission tables** use the 137.83 KB package and the earlier helper rule. With the real checkpoint size (0.87 MB) and the final helper rule, HAWK finds 1.16 points more than DARP and 1.58 more than CBBA.
-- **Retirement** is sensitive to errors in the return energy: without a margin, a 5% error broke the reserve in 99 of 100 missions of a stress test.
+- **Retirement** is sensitive to errors in the return energy: without a margin, a 5% error broke the reserve in 99 of 100 missions of a stress test, by at most 1.1 kJ. All UAVs returned. After an unexpected wait of 600 s, no UAV could return.
 - **Coverage:** DARP and CBBA cover the area faster. HAWK finds more objects.
 - **This repository:** the detector scripts were not run again after their paths were changed. The stored results come from the original runs.
 

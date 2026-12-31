@@ -50,7 +50,7 @@ The stored output is [`results/CHECK_AGAINST_PAPER.md`](results/CHECK_AGAINST_PA
 | 15 against 8 reserves; 21 of 800 | [`reserve_sizing`](results/07_fleet_and_retirement/reserve_sizing) |
 | CBBA and greedy: 12 UAVs | [`cbba_comparison/summary.csv`](results/07_fleet_and_retirement/cbba_comparison/summary.csv) |
 | Margin: 92 missions, 0, 0.66 points | [`margin_test`](results/07_fleet_and_retirement/margin_test) |
-| 99 of 100 (Limitations) | [`retirement_stress/summary.csv`](results/07_fleet_and_retirement/retirement_stress/summary.csv) |
+| 99 of 100; 1.1 kJ; wait of 600 s (Limitations) | [`summary.csv`, `sortie_outcomes.csv`](results/07_fleet_and_retirement/retirement_stress) |
 | Final helper rule and replacements | [`helper_rule`](results/09_objects_found/helper_rule) |
 | Real checkpoint size, 867,875 bytes: 1.16, 1.58, 1.86, 0.85 | [`real_size_check/RESULTS.txt`](results/09_objects_found/real_size_check/RESULTS.txt) |
 

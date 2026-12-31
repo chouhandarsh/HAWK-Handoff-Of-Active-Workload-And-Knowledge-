@@ -16,7 +16,7 @@ python experiments/rebuild_tables.py
 ```
 
 The last command prints every table with three columns: paper, rebuilt, equal or not. It takes less than one minute.
-Expected last line: `277 values equal, 1 known differences, 0 other differences.`
+Expected last line: `279 values equal, 1 known differences, 0 other differences.`
 
 ### Table by table
 
