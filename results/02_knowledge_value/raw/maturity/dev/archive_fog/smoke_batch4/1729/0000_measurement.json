@@ -1,0 +1,14 @@
+{
+  "n": 0,
+  "updates": 0,
+  "wall_s": 0.0,
+  "device_s": 0.0,
+  "peak": 0,
+  "bytes": 867875,
+  "serialize_ms": 12.091702000020632,
+  "load_verify_ms": 83.45203499999343,
+  "adapter_l2": 0.0,
+  "changed_adapter_elements": 0,
+  "payload_sha256": "75518e73bc8cc416d59c869dc2cc9ce8802882985bccf677ea450c1c9366a0d3",
+  "predictions_sha256": "674bd62a5fee599bd929a3664584b6cf131b51d7866773ec4f2305a086964a71"
+}

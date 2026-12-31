@@ -1,0 +1,2 @@
+# Keep every file byte for byte, so that the recorded hashes stay valid on every system.
+* -text

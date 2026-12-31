@@ -12,7 +12,7 @@ In A the first capture is 50 m from base, so entry at 10 m/s takes 5 s. Scanning
 
 Scenario E uses one 65 s dwell to keep the partially charged aircraft in its first cell while its peers start scanning. Its predictive guard allows the dwell and rejects the following scan at 70 s. That cutoff falls in both peers' positive-duration scan legs and follows from the task and battery settings.
 
-The automated suite independently exercises A–J and adds illegal-transition rejection, finite charging and same-airframe reuse, replacement during an unfinished follow-up, deadline-boundary capture and infeasible dispatch, a 2D crossing between distinct task assignments, and exact repeated logs for a fixed seed. The [test log](results/raw/tests.log) records the executed tests. Each [case manifest](results/raw/) includes the geometry, task IDs, parameters, and any partial battery or priority control inputs. Prior Phase 0 and Phase 1 sample identities, physics, and archived metric definitions are checked with the [legacy replay table](results/raw/legacy_replay.csv).
+The automated suite independently exercises A–J and adds illegal-transition rejection, finite charging and same-airframe reuse, replacement during an unfinished follow-up, deadline-boundary capture and infeasible dispatch, a 2D crossing between distinct task assignments, and exact repeated logs for a fixed seed. The test log (file not included) records the executed tests. Each [case manifest](results/raw/) includes the geometry, task IDs, parameters, and any partial battery or priority control inputs. Prior Phase 0 and Phase 1 sample identities, physics, and archived metric definitions are checked with the legacy replay table (file not included).
 
 ## Regression modes
 

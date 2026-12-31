@@ -1,7 +1,7 @@
 # Manuscript-to-code mapping
 
 The requested `paper/main.tex` path was absent. The latest local manuscript
-export, `C:\Users\darsh\Downloads\KAHO (1).zip`, contains the manuscript as
+export, `C:\Users\<user>\Downloads\KAHO (1).zip`, contains the manuscript as
 `main.tex`. Its member SHA-256 is
 `9ca9f21be31d451c617c2d0319a198229334eaf12fcf3ef208f07381e3282689`.
 The ZIP SHA-256 is

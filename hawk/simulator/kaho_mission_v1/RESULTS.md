@@ -21,7 +21,7 @@ FIFO dispatcher.
 | G · Short mission | 5 s | 1 | 0 | One cell completed with zero battery retirements or handoff events. |
 
 The independently calculated Control B times matched exactly, including
-the 85 s final recovery and 10,000 J total flight energy. [Analytical timeline](SIMULATOR_VALIDATION.md#analytical-timeline) · [Raw controlled results](results/raw/controls.csv)
+the 85 s final recovery and 10,000 J total flight energy. [Analytical timeline](SIMULATOR_VALIDATION.md#analytical-timeline) · Raw controlled results (file not included)
 
 ## Pilot matrix
 
@@ -82,7 +82,7 @@ and 4,903.48 s respectively. The setup models different resource paths and
 fixed handling times. These results do not establish a real-world
 preference between swapping and charging.
 
-[All metrics by setting](results/summary.csv) · [All mission-level rows](results/raw/missions.csv) · [Individual event logs](results/events/)
+[All metrics by setting](results/summary.csv) · [All mission-level rows](results/raw/missions.csv) · Individual event logs (file not included)
 
 ## Figure set
 

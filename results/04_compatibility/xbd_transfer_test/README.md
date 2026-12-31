@@ -10,10 +10,10 @@ environment uses the original repository's compiled COCO extension and the share
 installation. The path below is the dependency location verified on this machine.
 
 ```powershell
-Set-Location 'D:\IITP\kaho\mission-planner'
+Set-Location '<repository>'
 $stage = '.\experiments\kaho_sitl_v1\stage13'
-$gpu = 'D:\Pytorch\venv\Scripts\python.exe'
-$env:KAHO_YOLO_PACKAGES = 'C:\Users\darsh\AppData\Local\Programs\Python\Python311\Lib\site-packages'
+$gpu = '<python with CUDA>'
+$env:KAHO_YOLO_PACKAGES = '<folder with ultralytics>'
 & $gpu -B -u "$stage\gpu.py"
 python -B -u "$stage\measure.py"
 python -B -u "$stage\analyze.py"

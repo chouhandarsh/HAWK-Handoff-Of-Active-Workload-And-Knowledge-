@@ -1,7 +1,7 @@
 # Reproduce the retirement experiment
 
 Use Python 3.11 in the existing workspace and the packages in
-[requirements.txt](requirements.txt). Keep the original Phase 0 directory
+[requirements.txt](../../../requirements.txt). Keep the original Phase 0 directory
 and Florence measurement files at their existing paths. The versioned
 integration checks exact source and configuration hashes before importing
 the Phase 0 engine. The policy runner reads the measured payload sizes

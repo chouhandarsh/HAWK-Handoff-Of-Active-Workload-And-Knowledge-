@@ -15,7 +15,8 @@ sys.path.insert(0, str(Path(".cache/metrics").resolve()))
 from pycocotools.coco import COCO
 from pycocotools.cocoeval import COCOeval
 
-cfg = json.loads(Path("configs/05_source.yaml").read_text())
+STUDY = Path(__file__).resolve().parents[2] / "experiments/01_exact_handoff/xbd_study"
+cfg = json.loads((STUDY / "configs/05_source.yaml").read_text())
 out = Path("results/source_training")
 weights = Path("checkpoints/source_building.pt")
 

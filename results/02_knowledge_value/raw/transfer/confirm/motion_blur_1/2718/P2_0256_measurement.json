@@ -1,0 +1,20 @@
+{
+  "policy": "P2",
+  "n": 256,
+  "wall_s": 0.0,
+  "device_s": 0.0,
+  "updates": 0,
+  "peak": 0,
+  "predictions_sha256": "8408abf9a85d89dc41291a057ba65e86c79b11505b3420475035fd216879a94a",
+  "init_ms": 8253.873480000038,
+  "restore_ms": 86.11492599993653,
+  "payload_bytes": 867875,
+  "serialize_ms": 18.883452999943984,
+  "exact_restore": true,
+  "inherited_optimizer": false,
+  "estimated_link_seconds": {
+    "1": 6.943,
+    "10": 0.6943,
+    "100": 0.06943
+  }
+}

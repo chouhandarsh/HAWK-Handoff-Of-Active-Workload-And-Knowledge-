@@ -27,5 +27,5 @@ Repeat the same stage to resume using the per-seed run records in `results/raw/j
 | Mapping and formal validation | [IMPLEMENTATION_AUDIT.md](IMPLEMENTATION_AUDIT.md), [JOINT_GAME_VALIDATION.md](JOINT_GAME_VALIDATION.md) |
 | Opportunity definition and analysis | [MULTIPLAYER_ANALYSIS.md](MULTIPLAYER_ANALYSIS.md), [STATISTICAL_ANALYSIS.md](STATISTICAL_ANALYSIS.md), [LIMITATIONS.md](LIMITATIONS.md) |
 | Configuration and freeze | [Protocol](configs/protocol.yaml), [protocol lock](results/protocol_lock.json) |
-| Mission metrics and confidence intervals | [Summary](results/summary.csv), [paired intervals](results/raw/paired_intervals.csv) |
+| Mission metrics and confidence intervals | [Summary](results/summary.csv), paired intervals (file not included) |
 | Reproducibility evidence | [Raw records and tests](results/raw/), [vector PDFs and 600 DPI PNGs](results/figures/) |

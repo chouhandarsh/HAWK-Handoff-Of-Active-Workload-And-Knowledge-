@@ -1,6 +1,6 @@
 # Game formulation audit
 
-The implementation follows Section IV-D of the local `C:/Users/darsh/Downloads/KAHO (17).pdf`, SHA-256 `2e65850aa334d323ac0535caf6ac192cb4a7b20ac35b3c31e53dba8321ea8468`. Pages 6 and 9–12 cover (G9a), field eligibility, Equations (56)–(73), Theorem 1 and Algorithm 1. The Phase 2A integration verifies the archived source hashes in its [verification record](../kaho_multihelper_v1/results/raw/verification.json).
+The implementation follows Section IV-D of the local `C:/Users/<user>/Downloads/KAHO (17).pdf`, SHA-256 `2e65850aa334d323ac0535caf6ac192cb4a7b20ac35b3c31e53dba8321ea8468`. Pages 6 and 9–12 cover (G9a), field eligibility, Equations (56)–(73), Theorem 1 and Algorithm 1. The Phase 2A integration verifies the archived source hashes in its [verification record](../kaho_multihelper_v1/results/raw/verification.json).
 
 | Manuscript | Implementation |
 | --- | --- |

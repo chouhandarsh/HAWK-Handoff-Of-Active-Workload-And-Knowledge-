@@ -1,0 +1,204 @@
+diff --git a/detectron2/data/transforms/transform.py b/detectron2/data/transforms/transform.py
+index de44b99..46769a2 100644
+--- a/detectron2/data/transforms/transform.py
++++ b/detectron2/data/transforms/transform.py
+@@ -43,7 +43,7 @@ class ExtentTransform(Transform):
+     See: https://pillow.readthedocs.io/en/latest/PIL.html#PIL.ImageTransform.ExtentTransform
+     """
+ 
+-    def __init__(self, src_rect, output_size, interp=Image.LINEAR, fill=0):
++    def __init__(self, src_rect, output_size, interp=Image.BILINEAR, fill=0):
+         """
+         Args:
+             src_rect (x0, y0, x1, y1): src coordinates
+diff --git a/detectron2/modeling/backbone/swin.py b/detectron2/modeling/backbone/swin.py
+index 9e8995d..d89b1aa 100644
+--- a/detectron2/modeling/backbone/swin.py
++++ b/detectron2/modeling/backbone/swin.py
+@@ -26,7 +26,16 @@ from detectron2.layers import ShapeSpec, LayerNorm
+ from detectron2.config import CfgNode as CN
+ 
+ import logging
+-from tutel.impls.moe_layer import MOELayer
++try:
++    from tutel.impls.moe_layer import MOELayer
++except ModuleNotFoundError as exc:
++    if exc.name != "tutel":
++        raise
++
++    class MOELayer(nn.Module):
++        def __init__(self, *args, **kwargs):
++            raise ImportError("Tutel is required for MoE adapters")
++
+ 
+ _to_2tuple = nn.modules.utils._ntuple(2)
+ 
+diff --git a/scripts/coco_adapt_R50.sh b/scripts/coco_adapt_R50.sh
+index 8675bf3..2099103 100755
+--- a/scripts/coco_adapt_R50.sh
++++ b/scripts/coco_adapt_R50.sh
+@@ -7,6 +7,7 @@ export bb="R50"
+ export config_path="configs/TTA/COCO_${bb}.yaml"
+ 
+ # Collect Feature Statistics
++
+ python tools/train_net.py \
+   	--config-file "./configs/Base/COCO_faster_rcnn_${bb}_FPN_1x.yaml" \
+   	--eval-only --wandb \
+diff --git a/tools/adapt_fog.py b/tools/adapt_fog.py
+new file mode 100644
+index 0000000..f60eb7c
+--- /dev/null
++++ b/tools/adapt_fog.py
+@@ -0,0 +1,68 @@
++import torch
++from pathlib import Path
++
++from train_net import Trainer, setup, default_argument_parser
++from detectron2.modeling.configure_adaptation_model import configure_model
++from detectron2.evaluation import inference_on_dataset_online_adaptation
++
++args = default_argument_parser().parse_args()
++cfg = setup(args)
++
++# Build model and configure trainable adapters
++model, optimizer, teacher = configure_model(cfg, Trainer)
++
++# Record initial trainable parameters
++initial = {
++    n: p.detach().cpu().clone()
++    for n, p in model.named_parameters()
++    if p.requires_grad
++}
++
++assert initial, "No trainable parameters found"
++
++print("Total parameters:",
++      sum(p.numel() for p in model.parameters()))
++
++print("Trainable parameters:",
++      sum(p.numel() for p in initial.values()))
++
++# Load fog dataset
++dataset = cfg.DATASETS.TEST[0]
++loader = Trainer.build_test_loader(cfg, dataset)
++evaluator = Trainer.build_evaluator(cfg, dataset)
++
++# Perform actual online learning
++results = inference_on_dataset_online_adaptation(
++    cfg, model, loader, optimizer, evaluator,
++    0, None, teacher_model=teacher,
++    domain_name="fog"
++)
++
++# Quantify parameter changes
++changed = 0
++delta_sq = 0.0
++
++for name, param in model.named_parameters():
++    if name in initial:
++        diff = param.detach().cpu() - initial[name]
++        changed += torch.count_nonzero(diff).item()
++        delta_sq += diff.square().sum().item()
++
++print("Changed parameter elements:", changed)
++print("Parameter change L2 norm:", delta_sq ** 0.5)
++
++# Save adapted model
++path = Path(cfg.OUTPUT_DIR)
++path.mkdir(parents=True, exist_ok=True)
++
++torch.save(
++    {"model": model.state_dict()},
++    path / "adapted_model.pth"
++)
++
++torch.save(initial, path / "initial_adapters.pth")
++
++print("Final results:", results)
++print("Adapted model saved successfully")
++print("Peak GPU memory:",
++      torch.cuda.max_memory_allocated() / 1024**3, "GiB")
+diff --git a/tools/receive_knowledge.py b/tools/receive_knowledge.py
+new file mode 100644
+index 0000000..7be2099
+--- /dev/null
++++ b/tools/receive_knowledge.py
+@@ -0,0 +1,77 @@
++import torch
++import time
++from pathlib import Path
++
++from train_net import Trainer, setup, default_argument_parser
++from detectron2.checkpoint import DetectionCheckpointer
++
++args = default_argument_parser().parse_args()
++cfg = setup(args)
++
++# Initialize UAV B independently
++model = Trainer.build_model(cfg)
++DetectionCheckpointer(model).load(cfg.MODEL.WEIGHTS)
++model.eval()
++
++print("\nUAV B initialized successfully")
++
++# Receive knowledge from UAV A
++path = Path("outputs/adapt_fog/knowledge_payload.pth")
++
++torch.cuda.synchronize()
++start = time.perf_counter()
++
++knowledge = torch.load(
++    path, map_location="cpu", weights_only=True
++)
++
++expected = {
++    name for name, _ in model.named_parameters()
++    if ".adapter." in name
++}
++
++assert set(knowledge) == expected, "Adapter mismatch"
++
++with torch.no_grad():
++    params = dict(model.named_parameters())
++    for name, tensor in knowledge.items():
++        target = params[name]
++        assert target.shape == tensor.shape, name
++        target.copy_(tensor.to(
++            device=target.device,
++            dtype=target.dtype
++        ))
++
++torch.cuda.synchronize()
++
++elapsed = time.perf_counter() - start
++
++print("Received parameters:",
++      sum(t.numel() for t in knowledge.values()))
++print("Received payload:", path.stat().st_size / 1024, "KiB")
++print("Loading time:", elapsed, "seconds")
++
++# Verify reconstructed model against UAV A
++donor = torch.load(
++    "outputs/adapt_fog/adapted_model.pth",
++    map_location="cpu",
++    weights_only=True
++)["model"]
++
++receiver = model.state_dict()
++
++assert set(receiver) == set(donor), "Architecture mismatch"
++
++different = [
++    name for name in receiver
++    if not torch.equal(receiver[name].cpu(), donor[name])
++]
++
++print("Mismatched tensors:", len(different))
++assert not different, different
++
++print("\nKNOWLEDGE HANDOFF SUCCESSFUL\n")
++
++# Evaluate UAV B without further learning
++results = Trainer.test(cfg, model)
++print("UAV B results:", results)

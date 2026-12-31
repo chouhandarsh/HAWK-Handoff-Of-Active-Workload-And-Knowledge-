@@ -1,0 +1,47 @@
+{
+  "phase": "dev",
+  "condition": "archive_fog",
+  "order_seed": 1729,
+  "variant": "smoke_isolated_batch2",
+  "model": "R50",
+  "batch": 2,
+  "milestones": [
+    0,
+    16
+  ],
+  "panel": [
+    284445,
+    102805,
+    15956,
+    323895,
+    249550,
+    244411,
+    552775,
+    179141
+  ],
+  "stream": [
+    31817,
+    7991,
+    38048,
+    30675,
+    92124,
+    51309,
+    110999,
+    51712,
+    125952,
+    65485,
+    173044,
+    96549,
+    452515,
+    116825,
+    466339,
+    118515
+  ],
+  "freeze": "cc769f951f70718d813d6b4ed3d94ac9b871f0c4d773bdf70d1809f8d82e796f",
+  "evaluate_clean": true,
+  "audit": null,
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "frozen_model_sha256": "68718ebab1cfbd8af5ec200ddd515b15375854a5263ebfbe632a069aeae851a1"
+}

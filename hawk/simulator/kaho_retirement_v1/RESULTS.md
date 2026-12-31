@@ -142,7 +142,7 @@ Dynamic-KAHO missions, mean route delay was
 111.63 grid-min and mean observation
 interruption was 113.73
 grid-min, including deadline-censored intervals. They are elapsed service
-metrics, not a comparison of detection quality. [Individual intervals](results/raw/interruptions.csv)
+metrics, not a comparison of detection quality. Individual intervals (file not included)
 
 ## 6. Support for Eqs. (18)–(21)
 
@@ -178,7 +178,7 @@ missions and failed uploads remain in the raw data.
 - [Productive survey](results/figures/03_productive_survey.pdf) · [Completed workload](results/figures/04_mission_workload.pdf)
 - [Landing energy and interventions](results/figures/05_landing_energy_and_interventions.pdf) · [Observation interruption](results/figures/06_observation_interruption.pdf)
 - [Representative retirement trajectory](results/figures/07_representative_battery_trajectory.pdf)
-- [Raw missions](results/raw/missions.csv) · [Landing energies](results/raw/landings.csv) · [Event logs](results/events/) · [Descriptive summary](results/summary.csv) · [Verification](results/verification.json)
+- [Raw missions](results/raw/missions.csv) · Landing energies (file not included) · Event logs (file not included) · [Descriptive summary](results/summary.csv) · [Verification](results/verification.json)
 
 All figures also have 600-DPI PNG exports. Figure labels K, N and F denote
 KAHO payload, no transfer and full-model preservation. The 20, 25 and 30

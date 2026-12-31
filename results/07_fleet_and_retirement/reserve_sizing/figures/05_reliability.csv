@@ -1,0 +1,7 @@
+scenario,active,n,target,model,predicted,smallest_observed,smallest_certified,smallest_individual,any_tested_certified,peak_quantile,smallest_work_certified,confirmed_no_shortage,confirmed_lcb,simultaneous_lcb,immediate,mission_completion,pointwise_reference,predicted_pointwise,meets_individual,meets_simultaneous
+default,4,800,0.9,prediction,14.0,8.0,8.0,8.0,8.0,12,6.0,1.0,0.9962623371738993,0.9928155313327836,1.0,1.0,1.0,0.9342194222333713,True,True
+default,4,800,0.95,prediction,15.0,8.0,8.0,8.0,8.0,12,6.0,1.0,0.9962623371738993,0.9928155313327836,1.0,1.0,1.0,0.9628347726723795,True,True
+default,4,800,0.99,prediction,18.0,8.0,8.0,8.0,8.0,12,6.0,1.0,0.9962623371738993,0.9928155313327836,1.0,1.0,1.0,0.9950550634746121,True,True
+heterogeneous,4,800,0.9,prediction,13.0,6.0,6.0,6.0,6.0,10,,1.0,0.9962623371738993,0.9928155313327836,0.9815678689270679,0.02625,1.0,0.9258341052856645,True,True
+heterogeneous,4,800,0.95,prediction,14.0,6.0,6.0,6.0,6.0,10,,1.0,0.9962623371738993,0.9928155313327836,0.9815678689270679,0.02625,1.0,0.9583310235715,True,True
+heterogeneous,4,800,0.99,prediction,17.0,6.0,6.0,6.0,6.0,10,,1.0,0.9962623371738993,0.9928155313327836,0.9815678689270679,0.02625,1.0,0.994644182053601,True,True

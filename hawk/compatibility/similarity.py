@@ -1,4 +1,4 @@
-"""Statistics in KAHO K7, 22, 26a and 27. All sums use float64."""
+"""Descriptor and compatibility score of HAWK (K7, 22, 26a and 27 in the first draft). All sums use float64."""
 import numpy as np
 
 

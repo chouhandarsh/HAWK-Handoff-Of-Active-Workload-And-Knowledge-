@@ -1,0 +1,7 @@
+# Active fleet validation
+
+G5 underestimated the single-sortie strip-class minimum on 1,003 of 1,100 held-out maps. It matched 97 and overestimated none. Mean signed error across the 11 equally sampled settings was −5.16 aircraft. The 100 default maps had a prediction of 12 and a mean verified minimum of 15.96. The separate earlier pilot found 119 shortfalls in 150. The two studies use different route and mission assumptions.
+
+G2 fell short of local duration by 29.12% on average across maps, 29.39% in default. The comparison uses one reference second per work unit. See grids.csv for realized scan, turn, transition, observation and transit seconds. Expected follow-up counts differ from realized counts. The local duration excludes outbound travel, recovery and upload, which enter route feasibility separately. It is not a full mission makespan. No synthetic environmental features support a homogeneity claim.
+
+The checker enumerated 17,318,400 partitions. The dynamic program agreed on each grid. Executed static witnesses succeeded at each verified boundary and failed one below. The verified error of zero is an internal cross-check using the same known itinerary. It does not demonstrate an accurate forecast from density alone. With servicing and two additional reserves the smallest successful default active budget averaged 6.92. This is a separate achievable search with different capabilities. See sizing.csv for missing dynamic solutions and raw_results.csv for all 39,450 runs. All 387 selected event replays matched after JSON normalization.

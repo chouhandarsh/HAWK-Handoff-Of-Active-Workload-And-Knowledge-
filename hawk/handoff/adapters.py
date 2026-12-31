@@ -1,11 +1,13 @@
-"""YOLOv8s port of the KAHO K1-K5 update and strict adapter transport."""
-from kaho_source import make_model, weights, sha, cfg as source_cfg
+"""YOLOv8s port of the HAWK (K1-K5) update and strict adapter transport."""
+from hawk.handoff.source_model import make_model, weights, sha, cfg as source_cfg
 import json, io, math, time
 from pathlib import Path
 import torch
 from torch import nn
 
-cfg = json.loads(Path("configs/06_tta.yaml").read_text())
+STUDY = Path(__file__).resolve().parents[2] / "experiments/01_exact_handoff/xbd_study"
+
+cfg = json.loads((STUDY / "configs/06_tta.yaml").read_text())
 out = Path("results/continual_tta")
 root = Path("checkpoints/tta")
 identity = sha(json.dumps(cfg,sort_keys=True).encode())

@@ -1,0 +1,6 @@
+scenario,arm,target,minimum,active,reserve,joint,reduction
+default,A,0.95,10.0,4.0,6.0,10.0,0.0
+default,E,0.95,9.0,4.0,5.0,10.0,-11.11111111111111
+default,F,0.95,9.0,4.0,5.0,10.0,-11.11111111111111
+default,G,0.95,10.0,3.0,7.0,10.0,0.0
+default,Max,0.95,9.0,4.0,5.0,10.0,-11.11111111111111

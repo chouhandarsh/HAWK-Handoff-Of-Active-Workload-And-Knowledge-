@@ -9,7 +9,7 @@ manuscript and the earlier detection experiments retain their original locations
 ## Reproduce
 
 From the `experiments/kaho_active_fleet_v1` directory, use Python 3.11 and the
-versions in [requirements.txt](requirements.txt).
+versions in [requirements.txt](../../../requirements.txt).
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -28,12 +28,12 @@ are already available.
 
 | File | Contents |
 |---|---|
-| [scenarios.csv](results/raw/scenarios.csv) | G2, waypoint and corrected WU totals, G5, exact minimum, and outcomes |
-| [grids.csv](results/raw/grids.csv) | Grid and density inputs, workload decomposition, G3, G4, and per-grid minima |
-| [fleet_trials.csv](results/raw/fleet_trials.csv) | All active-fleet trials including failures, workload completion, survey and recovery times, and energy |
-| [route_trials.csv](results/raw/route_trials.csv) | Per-aircraft assignments, planned feasibility and early returns |
-| [waypoints.jsonl.gz](results/raw/waypoints.jsonl.gz) | Planned Cartesian legs and executed time/battery records by scenario and route ID |
-| [buildings.csv](results/raw/buildings.csv) | Building coordinates and unique planned follow-ups |
+| scenarios.csv (file not included) | G2, waypoint and corrected WU totals, G5, exact minimum, and outcomes |
+| grids.csv (file not included) | Grid and density inputs, workload decomposition, G3, G4, and per-grid minima |
+| fleet_trials.csv (file not included) | All active-fleet trials including failures, workload completion, survey and recovery times, and energy |
+| route_trials.csv (file not included) | Per-aircraft assignments, planned feasibility and early returns |
+| waypoints.jsonl.gz (file not included) | Planned Cartesian legs and executed time/battery records by scenario and route ID |
+| buildings.csv (file not included) | Building coordinates and unique planned follow-ups |
 | [run_metadata.json](results/raw/run_metadata.json) | Configuration, environment and source fingerprints |
 | [verification.json](results/verification.json) | Test, reproducibility and artifact checks |
 

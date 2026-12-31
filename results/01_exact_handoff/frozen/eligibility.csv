@@ -1,0 +1,19 @@
+event,catalog,grid,parents,groups,historical_panel_groups,panel_parents,available_adapt_parents,status
+guatemala-volcano,104001003E575F00,guatemala-volcano,5,5,0,0,5,fewer than 8 historical held-out groups
+hurricane-florence,10500100123A5000,hurricane-florence,6,6,0,0,6,fewer than 8 historical held-out groups
+hurricane-florence,1050010012411600,hurricane-florence,102,96,23,9,83,selected
+hurricane-harvey,105001000B95E100,hurricane-harvey-north,69,66,25,9,55,selected
+hurricane-harvey,105001000B95E100,hurricane-harvey-south,39,34,9,8,22,another grid from same event has more eligible parents
+hurricane-matthew,103001005E6EF000,hurricane-matthew,6,6,0,0,6,fewer than 8 historical held-out groups
+hurricane-matthew,103001005E8D5E00,hurricane-matthew,15,14,0,0,13,fewer than 8 historical held-out groups
+hurricane-matthew,103001005F15AA00,hurricane-matthew,9,9,0,0,9,fewer than 8 historical held-out groups
+hurricane-matthew,10400100233B1C00,hurricane-matthew,3,2,0,0,1,fewer than 8 historical held-out groups
+hurricane-matthew,104001002437EF00,hurricane-matthew,40,34,9,10,23,selected
+hurricane-michael,105001001292E000,hurricane-michael,98,82,33,19,67,selected
+mexico-earthquake,1030010072469D00,mexico-earthquake,38,35,9,10,26,selected
+midwest-flooding,104001004BC65000,midwest-flooding,55,48,16,13,37,selected
+midwest-flooding,104001004C36A300,midwest-flooding,11,11,0,0,11,fewer than 8 historical held-out groups
+midwest-flooding,1050010016812F00,midwest-flooding,14,14,0,0,14,fewer than 8 historical held-out groups
+palu-tsunami,10300100841CB500,palu-tsunami,42,34,9,13,23,selected
+santa-rosa-wildfire,105001000C5D4200,santa-rosa-wildfire,74,62,23,13,45,selected
+socal-fire,103001008513F200,socal-fire,307,229,0,0,0,source

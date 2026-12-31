@@ -1,5 +1,13 @@
 data/
 tmp/
+hawk/baselines/external/darp.py
+results/10_survey_methods/rows/
+*.pth
+*.pt
+.mpl/
+.yolo/
+results/**/cache/
+hawk/simulator/**/runs/
 .cache/
 __pycache__/
 *.pyc

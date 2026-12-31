@@ -1,6 +1,6 @@
 # KAHO Phase 0 multi-sortie simulator
 
-[Results](RESULTS.md) · [Repository audit](REPOSITORY_AUDIT.md) · [Assumptions](MODEL_ASSUMPTIONS.md) · [Validation](SIMULATOR_VALIDATION.md)
+[Results](RESULTS.md) · [Assumptions](MODEL_ASSUMPTIONS.md) · [Validation](SIMULATOR_VALIDATION.md)
 
 This isolated discrete-event simulator uses a synthetic geographical inventory,
 explicit waypoint operations and finite servicing resources. The YAML controls
@@ -10,7 +10,7 @@ replaced through the callable accepted by the mission engine.
 ## Run
 
 Use Python 3.11 from the `experiments/kaho_mission_v1` directory. The pinned
-dependencies are in [requirements.txt](requirements.txt).
+dependencies are in [requirements.txt](../../../requirements.txt).
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -33,8 +33,8 @@ an existing run. Completed outputs are under [results](results/).
 | [Base station](src/base_station.py), [servicing](src/servicing.py) | FIFO dispatch, finite swap bays, spare inventory and charger queue |
 | [Mission](src/mission.py), [events](src/event_log.py), [metrics](src/metrics.py) | Discrete-event clock, task continuity, interruption intervals and scorecards |
 | [Controls](src/controls.py), [tests](tests/test_simulator.py), [verification](src/verify.py) | Analytical timelines, invariants and independent event reconciliation |
-| [Pilot summary](results/summary.csv), [mission rows](results/raw/missions.csv), [control rows](results/raw/controls.csv) | All scenario metrics. Completion time is blank when work is unfinished. |
-| [Event logs](results/events/), [provenance](results/raw/configuration_and_provenance.json), [figures](results/figures/) | Gzip JSONL ledgers, run fingerprints, vector PDF and 600-DPI PNG figures |
+| [Pilot summary](results/summary.csv), [mission rows](results/raw/missions.csv), control rows (file not included) | All scenario metrics. Completion time is blank when work is unfinished. |
+| Event logs (file not included), [provenance](results/raw/configuration_and_provenance.json), [figures](results/figures/) | Gzip JSONL ledgers, run fingerprints, vector PDF and 600-DPI PNG figures |
 
 Each event carries a timestamp, sequence, and where applicable a physical UAV
 ID, pack ID, grid, sortie number, position and battery joules. A missed deadline

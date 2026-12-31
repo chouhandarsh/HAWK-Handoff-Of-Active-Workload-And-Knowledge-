@@ -1,0 +1,10 @@
+# Claim and evidence matrix
+
+| Claim | Evidence | Scope |
+| --- | --- | --- |
+| HAWK preserves the outgoing detector's inference state across repeated independent receivers. | 384 transfers matched adapter digests and all matched predictions, with zero immediate AP change. [Handoffs](analysis/handoffs.csv) | P2 and P3, pinned source, same-grid xBD. The operational checkpoint excludes optimizer and alignment history. |
+| P3 changes immediate AP relative to a conventional replacement by +0.046 AP50:95 points on average. | 95% paired event interval [-0.004, +0.098]. The event-bootstrap interval includes zero. [Event results](analysis/event_effects.csv) | Eight events, three reused orders, four handoffs, and the 16-tile primary interval. |
+| Transfer avoids measured recovery delay relative to the outgoing score. | Transfer cases recovered at zero tiles. P1 was unrecovered in 0.0% by 16 tiles under the ±0.10-point tolerance. [Recovery cases](analysis/recovery.csv) | Recovery uses each policy's outgoing score. Actual P3 and P1 optimizer effort remains separately measured. |
+| Extending P3 compared with cold-start TTA changes mission and survey AP. | Mission AP50:95 +0.029 [-0.006, +0.070]. Survey AP50:95 +0.038 [-0.004, +0.083]. [Mission pairs](analysis/paired_missions.csv) · [Survey pairs](analysis/paired_survey.csv) | Five-UAV primary configuration. Secondary paired summaries. |
+| P3 and uninterrupted TTA produce measured differences. | P3 minus P4 mission AP50:95 -0.040 [-0.100, +0.017] and survey AP50:95 -0.033 [-0.090, +0.020]. [Mission pairs](analysis/paired_missions.csv) · [Survey pairs](analysis/paired_survey.csv) | P4 preserves optimizer and running statistics. This study draws no equivalence conclusion. |
+| The findings bear on same-grid checkpoint continuity. | Independent receiver experiments and geographically disjoint panels under a fixed replacement schedule. [Protocol](../../docs/protocols/01_exact_handoff/PROTOCOL.md) | No cross-grid donor-quality inference, flight measurement, or evidence on an unseen xBD event population. |

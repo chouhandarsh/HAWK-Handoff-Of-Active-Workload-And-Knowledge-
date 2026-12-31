@@ -1,0 +1,21 @@
+{
+  "n": 256,
+  "updates": 128,
+  "wall_s": 116.05153840602361,
+  "device_s": 112.69382873535162,
+  "peak": 4579008000,
+  "bytes": 867875,
+  "serialize_ms": 10.12513699970441,
+  "load_verify_ms": 60.862660997372586,
+  "receiver_device_ms": 452.4492899981851,
+  "adapter_l2": 0.28666791319847107,
+  "changed_adapter_elements": 211616,
+  "stage_adapter_l2": {
+    "res2": 0.2240197156511602,
+    "res3": 0.12757813808546517,
+    "res4": 0.1199505817054501,
+    "res5": 0.03646008399012099
+  },
+  "payload_sha256": "c8c8b2c8902a86d890acc7ff787d4d72ea84da3d8de8166d0351a8ee4ab7a065",
+  "predictions_sha256": "095918ed33cd094cc3f1bcc95e128f87039e637cf3a96f50b34858a9644f8dad"
+}

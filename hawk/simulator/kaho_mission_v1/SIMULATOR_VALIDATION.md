@@ -24,7 +24,7 @@ instead spends 4,000 J on the first two. A fresh UAV can finish the last
 cell from the saved cursor and return on 6,000 J. Work is complete at
 60 s, the interruption from retirement to first successor observation
 is 35 s and flight energy is 10,000 J. The executed pack and work
-ledgers agree. [Control B event log](results/events/control_B.jsonl.gz)
+ledgers agree. Control B event log (file not included)
 
 Control D removes the second physical UAV. The first aircraft lands
 at 40 s, occupies its charger until 70 s, redeploys under the same
@@ -32,7 +32,7 @@ identity, and completes at 105 s. Control E produces simultaneous
 retirements with one waiting request. Control C censors the interruption
 at the deadline during an unavailable replacement. Control F blocks
 the unsafe outbound dispatch. Controls A and G produce zero replacement
-requests. [All controlled mission rows](results/raw/controls.csv)
+requests. All controlled mission rows (file not included)
 
 ## Automated and artifact checks
 

@@ -1,0 +1,176 @@
+{
+  "frozen_utc": "2026-12-21T13:29:34.356271+00:00",
+  "parameters": {
+    "bootstrap_samples": 10000,
+    "bootstrap_seed": 1100600,
+    "config": {
+      "airborne_wait_s": 0,
+      "along_overlap": 0.2,
+      "area_m": [
+        2000,
+        2000
+      ],
+      "base_m": [
+        1000,
+        1000
+      ],
+      "buildings": {
+        "cluster_sigma_m": 160,
+        "clusters": 6,
+        "density_per_km2": 600,
+        "followup_probability": 0.08,
+        "layout": "uniform",
+        "mixed_multipliers": [
+          0.35,
+          0.75,
+          1.25,
+          1.65
+        ],
+        "uniform_fraction": 0.2
+      },
+      "camera_footprint_m": [
+        100,
+        100
+      ],
+      "cross_overlap": 0.2,
+      "deadline_s": 5400,
+      "endurance_s": 1800,
+      "grid_shape": [
+        2,
+        2
+      ],
+      "initial_active": 4,
+      "master_seed": 12210,
+      "observation_dwell_s": 5,
+      "physical_fleet": 6,
+      "power_w": {
+        "communication": 160,
+        "hover": 150,
+        "survey": 150,
+        "travel": 180,
+        "turn": 150,
+        "waiting": 150
+      },
+      "safety_fraction": 0.2,
+      "service": {
+        "charge_s": 600,
+        "chargers": 2,
+        "mode": "swap",
+        "spare_packs": 2,
+        "swap_bays": 2,
+        "swap_s": 600,
+        "turnaround_s": 0
+      },
+      "status_report_s": 0,
+      "survey_speed_mps": 5,
+      "travel_speed_mps": 10,
+      "turn_90_s": 2
+    },
+    "link": {
+      "availability": true,
+      "bandwidth_mbps": 10.0,
+      "cached_every_tasks": 0,
+      "channel_seed": 418,
+      "drop_probability": 0.0,
+      "failed_fraction": 0.25,
+      "inclusive_upload_w": 160.0,
+      "serialization_scale": 1.0,
+      "setup_latency_s": 0.0
+    },
+    "n": 100,
+    "payload": {
+      "full": {
+        "bytes": 44872481,
+        "serialization_s": 0.20773945
+      },
+      "light": {
+        "bytes": 137825,
+        "serialization_s": 0.00210975
+      }
+    },
+    "phase0": {
+      "base_station.py": "292ae31552df0eb2456d63cf308da93fd2702027735f3256572e2847a8938a8e",
+      "battery.py": "7b316a74e458c7d505e4fb3afb845592d8f79c9fcbd3c1674339fc462a7a92af",
+      "cells.py": "3c71a51e8039af14fc9c95c59fc8f468d36f5c97d829aafe7ef95b6f31e11d61",
+      "config.py": "a13552fe1952fc5eea40ba5423b41a66a01030342b8bc62eb15d0a876ae3151d",
+      "controls.py": "d1c31bee5852ecc63ab930c246fb8241b6e596c538de2cda8525c672ab2b6dc3",
+      "event_log.py": "15f36c3c13364f53999a42d3b38d0dad6d29484bd8fa61ea2fea6b4b3f02b5ec",
+      "geography.py": "8c2965be30606c8592378284eab1cbc6483959a74626d11257ab37f0718030cf",
+      "grids.py": "069dc03032a8c4a518d47ca4665fec0602584580411edfefbc6235b0579181ea",
+      "metrics.py": "8d193046ed399357f64f03214c160da377ae80597a5124d267fd261fee20b34b",
+      "mission.py": "20c0cbaf3b73af61df852e9c6cea6059ba753ec7c1c6fef0c61c8b9999d0cf4d",
+      "routes.py": "a7294706cb852c9529014d5625d43ae60f6cbfd87eeba109bd461323861ba5fb",
+      "servicing.py": "2aaec4c3736b93ff734bada60fd5fdaaba78cafbe2994ac2d7238b27f9731bef",
+      "uav.py": "536f81cbd117bd7da007e722b37ac95aa6ee4dadcfed546750a881a9e044e57e"
+    },
+    "python": "3.11.9",
+    "seed_start": 1110000,
+    "source": {
+      "kaho_mission_v1\\configs\\default.yaml": "329cfeff882e318a2d3ced1092db01b3ddaf07a1b5b7aecc546efd645c04e18f",
+      "kaho_retirement_v1\\configs\\protocol.yaml": "afc4a0b5a084e23e5d80c81c1abfa9dcd7ad6a37564156e0acfcb72e77da62de",
+      "kaho_retirement_v1\\src\\analysis.py": "99e8f49c80623a70fcfc1ae4bb555a4852361b8ef50a8041787f99d5b29e32a8",
+      "kaho_retirement_v1\\src\\analytical.py": "cfcf557e6de22f11a696f9280be6d26a0b5c61970f88a6a8a5bdc8f8f0a7c555",
+      "kaho_retirement_v1\\src\\integration.py": "00210197276ab9250ee86802cfd82e9d66ff01e3ef85601b38828f61944f9ef3",
+      "kaho_retirement_v1\\src\\policies.py": "002e7938999c5e12461563a1ee15dfe70efdf5784711a92f5741328f9690f634",
+      "kaho_retirement_v1\\src\\preservation.py": "83639ac4a776a030617dbf5eb9578bf67444c82b2f5c0145e2c3200d67e193cc",
+      "kaho_retirement_v1\\src\\report_results.py": "362e5eb08535f55571e80e5871eadfea6408e616ab10164fb0d4dfddb42e6764",
+      "kaho_retirement_v1\\src\\retirement_figures.py": "3c75db3ce148e06c6e051b6855dc71d9adda5d765bf5a4214e159fd0e456a767",
+      "kaho_retirement_v1\\src\\retirement_metrics.py": "3a12a8238c65d6bd8e1771646372f363873c7b9dc56e86f24e9f4005fd8fbb1a",
+      "kaho_retirement_v1\\src\\retirement_run.py": "fde4ea7e1a605e7115c0f94e40ed6f7f7bde7df4831b1302d4cab365f02dc4b3",
+      "kaho_retirement_v1\\src\\retirement_verify.py": "55df49c22ffecb83fabbe0f723a56b904659479563d33a8ba8403eceabbeb4c0",
+      "kaho_retirement_v1\\src\\versioned.py": "7e257d1839c7ecec3e7a5c627a3572300bcd84190a5271dd7add4b6364fb23ec",
+      "kaho_retirement_validation_v2\\PROTOCOL.md": "eda8b179600666029ac56b57bca9d59a7f0639a22ab201f875c739b141c90425",
+      "kaho_retirement_validation_v2\\audit.py": "c8511e57993ca04af7344befed20c4bb005023489d7eff218bbc6dd011356f2a",
+      "kaho_retirement_validation_v2\\bridge.py": "87b794c2151d32ba83f083af6e8d0b3bf7d88b8b609ad3acb2e67532c774ef5e",
+      "kaho_retirement_validation_v2\\check_states.py": "6cbf19be7f146f280a55ffcd181c41cae12e3d15eee0111015326a4c8eb1577e",
+      "kaho_retirement_validation_v2\\physical.py": "056a3f446790592a215cf0e03d362cfdbaed2dfddad57f87f6ed4b4624c5e116",
+      "kaho_retirement_validation_v2\\reference.py": "63f3c43591703e2ef872d518b16b13e773afe70f973bf8d8ba90d86443ff8059",
+      "kaho_retirement_validation_v2\\run.py": "7c0a8973cf57603c276ba9e544eb5f25e23cd4465d076910beef3d58c19af8e0"
+    },
+    "stress": {
+      "capacity_90": {
+        "cap": 0.9
+      },
+      "capacity_95": {
+        "cap": 0.95
+      },
+      "delay_30": {
+        "delay": 30.0
+      },
+      "delay_5": {
+        "delay": 5.0
+      },
+      "known_outage": {
+        "outage": true
+      },
+      "nominal": {},
+      "return_105": {
+        "mult": 1.05
+      },
+      "return_110": {
+        "mult": 1.1
+      },
+      "return_115": {
+        "mult": 1.15
+      },
+      "return_120": {
+        "mult": 1.2
+      },
+      "timeout_600": {
+        "delay": 600.0,
+        "timeout": true
+      },
+      "upload_150": {
+        "power": 1.5
+      },
+      "upload_200": {
+        "power": 2.0
+      }
+    },
+    "timing": {
+      "summary_sha256": "6b7d4e8e6796bc2bc4940946dc23680800fc234ae52681649c9ade3946d6ac07",
+      "timing_sha256": "f267622cede503b0b2e78af822539444732e37af06311c016f7ee84d4c5b8b39"
+    }
+  },
+  "pilot_sha": "4f86ce5a1ae6856b673722491bddbc82998aaff34b42a86f3bf15b8b045b8e63"
+}

@@ -1,0 +1,86 @@
+{
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/datasets/coco/annotations/instances_val2017.json": {
+    "size": 19987840,
+    "mtime_ns": 1504292552000000000,
+    "ctime_ns": 1798122777752638471,
+    "digest": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/source_model/faster_rcnn_r50_coco.pth": {
+    "size": 167319347,
+    "mtime_ns": 1721333644000000000,
+    "ctime_ns": 1798122781964705331,
+    "digest": "22a21da9346dea20ff51efb71b8f75e43b4eec0c6f9f639ad47552e4075dc495"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/feature_stats/COCO_R50_stats.pt": {
+    "size": 341435807,
+    "mtime_ns": 1721346978000000000,
+    "ctime_ns": 1798122780516682337,
+    "digest": "fc4af1c877cb1d2ad39c77f86357447ccd434dd9ecf216f46cbfd869a827436d"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/configs/TTA/COCO_R50.yaml": {
+    "size": 619,
+    "mtime_ns": 1797060904000000000,
+    "ctime_ns": 1798122777612636250,
+    "digest": "d72147b011829a78a095a9ea85221420d36ae6cb8abd3b455b529605e9419a6f"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/configs/TTA/COCO_swinT.yaml": {
+    "size": 632,
+    "mtime_ns": 1797060904000000000,
+    "ctime_ns": 1798122777612636250,
+    "digest": "271d6e1248c532994fb6f676fc9307cdc37696178b3bbc3040053db1b4cc11d0"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/scripts/coco_adapt_R50.sh": {
+    "size": 1879,
+    "mtime_ns": 1797082824000000000,
+    "ctime_ns": 1798122780516682337,
+    "digest": "4706aa57cbb8ff70fc655e27e8e16c0e41aec8dbaac1447be16a9d94015f4fa6"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/tools/adapt_fog.py": {
+    "size": 1876,
+    "mtime_ns": 1797095804000000000,
+    "ctime_ns": 1798122781964705331,
+    "digest": "0d7705055940e20d1315f20305e19362cb70578bc00dcc985fd69f4769db69cc"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/tools/receive_knowledge.py": {
+    "size": 1915,
+    "mtime_ns": 1797145392000000000,
+    "ctime_ns": 1798122781964705331,
+    "digest": "6b2879d8ba978c196b34e7204abbdd7869668d56a4b5105532a3f2e930a9584a"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/tools/train_net.py": {
+    "size": 7890,
+    "mtime_ns": 1797060906000000000,
+    "ctime_ns": 1798122781964705331,
+    "digest": "ff6f3c90f13a68d3c554a44fbe64ed138759acfe6354b4b987f9da30563216b5"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/detectron2/evaluation/evaluator.py": {
+    "size": 36899,
+    "mtime_ns": 1797060906000000000,
+    "ctime_ns": 1798122777760638598,
+    "digest": "74703a9267a64ac78ea995396a83cfb81fe00ce5029edaa9731f1b157520cead"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/detectron2/evaluation/coco_evaluation.py": {
+    "size": 30603,
+    "mtime_ns": 1797060906000000000,
+    "ctime_ns": 1798122777760638598,
+    "digest": "2d71481545a0e34a29c657ae20891c4d3915789e25b71fe914a7a456986b77c2"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/detectron2/modeling/configure_adaptation_model.py": {
+    "size": 8237,
+    "mtime_ns": 1797060906000000000,
+    "ctime_ns": 1798122777768638725,
+    "digest": "3e994e8143b0ddca0b0674b6fa0dfdf87aeac9d83557a554eb8d118035216323"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/ContinualTTA_ObjectDetection/detectron2/modeling/meta_arch/rcnn.py": {
+    "size": 31944,
+    "mtime_ns": 1797060906000000000,
+    "ctime_ns": 1798122777768638725,
+    "digest": "a5771321709e002d86c84cb91de26de6ba5ede8ce0959a2224385c8df8b737f9"
+  },
+  "/DATA/mudita_2511mc11/hawk/HAWK_portable/server_addon/hawk_server_v1/inputs/val2017.zip": {
+    "size": 815585330,
+    "mtime_ns": 1798132801688503373,
+    "ctime_ns": 1798132801688503373,
+    "digest": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05"
+  }
+}

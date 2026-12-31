@@ -41,5 +41,5 @@ All six pilot runs still had unfinished work at 5,400 s. The two assisted runs w
 
 ## Evidence
 
-- [Per-run metrics](results/summary.csv), [independent verification](results/raw/verification.json), [test log](results/raw/tests.log), [archived replay records](results/raw/legacy_replay.csv) and [trajectory overlap intervals](results/raw/trajectory_conflicts.csv).
+- [Per-run metrics](results/summary.csv), [independent verification](results/raw/verification.json), test log (file not included), archived replay records (file not included) and trajectory overlap intervals (file not included).
 - [Before assistance](results/figures/01_before_assistance.pdf), [routes after assistance](results/figures/02_after_assistance.pdf), [distinct assignments](results/figures/03_distinct_assignments.pdf), [remaining workload](results/figures/04_remaining_workload.pdf), [UAV activity](results/figures/05_uav_activity.pdf) and [concurrent retirement](results/figures/06_concurrent_retirement.pdf). Each figure has a 600 DPI PNG alongside its vector PDF.

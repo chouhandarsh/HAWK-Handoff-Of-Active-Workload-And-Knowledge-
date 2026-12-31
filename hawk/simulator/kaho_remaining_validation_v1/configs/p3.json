@@ -1,0 +1,57 @@
+{
+  "phase": 3,
+  "settings": [
+    "default",
+    "heterogeneous",
+    "mixed",
+    "clustered",
+    "low",
+    "high",
+    "short",
+    "long",
+    "limited",
+    "endurance20",
+    "endurance40",
+    "edge",
+    "corner"
+  ],
+  "primary": [
+    "default",
+    "heterogeneous"
+  ],
+  "active": [
+    4,
+    2,
+    6,
+    8
+  ],
+  "primary_active": 4,
+  "reserves": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "development": 100,
+  "confirmation": 800,
+  "secondary": 100,
+  "dev_base": 3100000,
+  "eval_base": 3200000,
+  "stride": 2000,
+  "targets": [
+    0.9,
+    0.95,
+    0.99
+  ],
+  "bootstrap": 3000251,
+  "baseline": 2
+}

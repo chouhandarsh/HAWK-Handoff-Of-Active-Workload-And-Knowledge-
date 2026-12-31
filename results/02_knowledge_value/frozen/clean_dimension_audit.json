@@ -1,0 +1,26 @@
+{
+  "dev_adapt": {
+    "checked": 1000,
+    "mismatches": []
+  },
+  "dev_panel": {
+    "checked": 256,
+    "mismatches": []
+  },
+  "dev_recovery": {
+    "checked": 600,
+    "mismatches": []
+  },
+  "confirm_adapt": {
+    "checked": 1000,
+    "mismatches": []
+  },
+  "confirm_panel": {
+    "checked": 512,
+    "mismatches": []
+  },
+  "confirm_recovery": {
+    "checked": 1000,
+    "mismatches": []
+  }
+}

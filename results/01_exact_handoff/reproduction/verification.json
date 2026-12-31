@@ -1,0 +1,63 @@
+{
+  "runs": [
+    {
+      "archive": "knowledge_transfer",
+      "prediction_arrays": 1128,
+      "detections": 30338,
+      "scoring_rows": 12,
+      "identical_tables": [
+        "results.csv",
+        "differences.csv",
+        "test_order.csv"
+      ],
+      "historical_sha256": {
+        "results.csv": "36855433b92e75c6c2c59b425b7b5a1bdd5ac0823289032ee2d7a0dc81c6042d",
+        "differences.csv": "d0bd36297e631ae29c32287c85b0b62d898fa7779c437fd96c93369bcacc2887",
+        "test_order.csv": "0913e5ca87179f47db4e0f3676a26ac41dd263d60682edea6a5c33b911f22537",
+        "1729_A.npz": "06fd2fc6367acea9f63191ab78683eac6943bb9b436a04c7b2ae1acbbb0ba84c",
+        "1729_B.npz": "8877e9c225d48bf7a7c0266823f6eb344678aaf1b66ba3224337245f003d82c9",
+        "1729_C_before.npz": "06fd2fc6367acea9f63191ab78683eac6943bb9b436a04c7b2ae1acbbb0ba84c",
+        "1729_C_after.npz": "8877e9c225d48bf7a7c0266823f6eb344678aaf1b66ba3224337245f003d82c9",
+        "2718_A.npz": "06fd2fc6367acea9f63191ab78683eac6943bb9b436a04c7b2ae1acbbb0ba84c",
+        "2718_B.npz": "3939e8d4a3c1f1a44308e42c6713e0b9b9c056f07fc9402b540a52e09baabc08",
+        "2718_C_before.npz": "06fd2fc6367acea9f63191ab78683eac6943bb9b436a04c7b2ae1acbbb0ba84c",
+        "2718_C_after.npz": "3939e8d4a3c1f1a44308e42c6713e0b9b9c056f07fc9402b540a52e09baabc08",
+        "31415_A.npz": "06fd2fc6367acea9f63191ab78683eac6943bb9b436a04c7b2ae1acbbb0ba84c",
+        "31415_B.npz": "00a3834248eecce13ad555d21e1fecef303195efea4e69014b32ab51aae54e7a",
+        "31415_C_before.npz": "06fd2fc6367acea9f63191ab78683eac6943bb9b436a04c7b2ae1acbbb0ba84c",
+        "31415_C_after.npz": "00a3834248eecce13ad555d21e1fecef303195efea4e69014b32ab51aae54e7a"
+      }
+    },
+    {
+      "archive": "replacement",
+      "prediction_arrays": 414,
+      "detections": 16045,
+      "scoring_rows": 54,
+      "identical_tables": [
+        "results.csv",
+        "differences.csv",
+        "order.csv",
+        "updates.csv"
+      ],
+      "historical_sha256": {
+        "results.csv": "e433ca965183ddd2bd27046425e24a7b176e6436599536946b556f1abf1c40eb",
+        "differences.csv": "8ec37f0306162ba4b501407daa7ca0be085da364ef5396f8556a804b322f85b2",
+        "order.csv": "e8a7ea9bb6dde4315c98f451687bc94853f232accd4b962ee6d5577a06b32c69",
+        "updates.csv": "285fb6961ca697e9aee87f750d4c7434f2fb6d0e8e3dce84935ac80d7e1812ef",
+        "1729_conventional.npz": "7ebac66d8c2660b7438eaf8b813c07ff64d14d2bdba460e5ff0089044dd5a308",
+        "1729_kaho.npz": "47e051c14cac4536b9d649eb8b61698e4302c546e8f2492fab8757f3c06a7d91",
+        "1729_uninterrupted.npz": "6a08857892fd48414c44857337e50bbe2c6a58c6f35eb58b72733430d86e0d9a",
+        "2718_conventional.npz": "7ebac66d8c2660b7438eaf8b813c07ff64d14d2bdba460e5ff0089044dd5a308",
+        "2718_kaho.npz": "35f6a9efa8aa9fde6536ccb02c8b83baf7cc1b279ffc7f3e34356c9f6d79618a",
+        "2718_uninterrupted.npz": "fe85d2753db807ae9870224bb790be605eb082f93fabcc4c9b40b8d9bb0577bd",
+        "31415_conventional.npz": "7ebac66d8c2660b7438eaf8b813c07ff64d14d2bdba460e5ff0089044dd5a308",
+        "31415_kaho.npz": "6f8e0e465dd6dcf918a3ecf0beb5b1adc5ddc711cc45cd06010203f7da3ef1c1",
+        "31415_uninterrupted.npz": "7b3436db92df171331e4aa1abca7981ba8e8131f922399e7a0519fa38279a614"
+      }
+    }
+  ],
+  "torch": "2.14.0+cu132",
+  "ultralytics": "8.4.233",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU"
+}

@@ -6,4 +6,4 @@ Each evaluation decision records the number of field aircraft available, field c
 
 The field trial is compared with the final joint profile to count field destinations revised after reserve admission. G is also compared with F on the same immutable game even when their live trajectories differ. The code checks that a change from F's profile appears only after the first best-response sweep. The archived Phase 2B audit measures consecutive opportunities as exact event times. Close gaps indicate cases that a waiting or pooling mechanism could have combined. Phase 2C neither pools them nor delays those helpers.
 
-Measured counts, candidate and dispatch distinctions and conditional results are in [RESULTS.md](RESULTS.md), [analysis.json](results/raw/analysis.json) and the [epoch records](results/raw/evaluation_epochs.csv).
+Measured counts, candidate and dispatch distinctions and conditional results are in [RESULTS.md](RESULTS.md), analysis.json (file not included) and the epoch records (file not included).

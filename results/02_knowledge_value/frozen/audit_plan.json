@@ -1,0 +1,15 @@
+{
+  "purpose": "Diagnostic development-only variants after the published configuration, with each contrast changing one factor",
+  "condition": "archive_fog",
+  "order_seed": 1729,
+  "milestones": [0, 512, 1000],
+  "variants": [
+    {"name": "lr_lower", "learning_rate": 0.0003},
+    {"name": "lr_higher", "learning_rate": 0.003},
+    {"name": "no_foreground_gradient", "foreground_weight": 0.0},
+    {"name": "late_stages", "adapter_stages": ["res4", "res5"]},
+    {"name": "swin", "backbone": "swinT"}
+  ],
+  "selector_eligible": false,
+  "explanation": "Swin uses its original compatible feature statistics. This measures the combined backbone and matched source-statistics change, without attributing the difference to architecture alone."
+}

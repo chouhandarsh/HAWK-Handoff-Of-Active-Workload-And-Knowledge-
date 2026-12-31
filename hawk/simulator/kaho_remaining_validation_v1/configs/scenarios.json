@@ -1,0 +1,115 @@
+{
+  "default": {},
+  "heterogeneous": {
+    "buildings": {
+      "layout": "mixed",
+      "mixed_multipliers": [
+        2.4,
+        0.04,
+        0.09,
+        1.6
+      ]
+    }
+  },
+  "mixed": {
+    "buildings": {
+      "layout": "mixed"
+    }
+  },
+  "clustered": {
+    "buildings": {
+      "layout": "clustered"
+    }
+  },
+  "low": {
+    "buildings": {
+      "density_per_km2": 200
+    }
+  },
+  "high": {
+    "buildings": {
+      "density_per_km2": 1000
+    }
+  },
+  "short": {
+    "deadline_s": 3600
+  },
+  "long": {
+    "deadline_s": 7200
+  },
+  "limited": {
+    "service": {
+      "swap_bays": 1,
+      "chargers": 1,
+      "spare_packs": 1,
+      "swap_s": 900,
+      "charge_s": 1200
+    }
+  },
+  "endurance20": {
+    "endurance_s": 1200
+  },
+  "endurance40": {
+    "endurance_s": 2400
+  },
+  "edge": {
+    "base_m": [
+      0,
+      1000
+    ]
+  },
+  "corner": {
+    "base_m": [
+      0,
+      0
+    ]
+  },
+  "six": {
+    "area_m": [
+      3000,
+      2000
+    ],
+    "base_m": [
+      1500,
+      1000
+    ],
+    "grid_shape": [
+      3,
+      2
+    ],
+    "initial_active": 6,
+    "physical_fleet": 9
+  },
+  "nine": {
+    "area_m": [
+      1800,
+      1800
+    ],
+    "base_m": [
+      900,
+      900
+    ],
+    "grid_shape": [
+      3,
+      3
+    ]
+  },
+  "rate05": {},
+  "rate20": {},
+  "low_long": {
+    "deadline_s": 7200,
+    "buildings": {
+      "density_per_km2": 200
+    }
+  },
+  "moderate": {
+    "buildings": {
+      "density_per_km2": 400
+    }
+  },
+  "very_low": {
+    "buildings": {
+      "density_per_km2": 100
+    }
+  }
+}

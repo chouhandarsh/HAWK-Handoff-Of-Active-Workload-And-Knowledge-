@@ -1,6 +1,6 @@
 # Statistical protocol
 
-Two development seeds per setting used a separate seed range. Preliminary development runs before the survey-arrival trigger and exact prefix forecasting update are retained in [development_preliminary](development_preliminary/). The final development run and [protocol lock](results/protocol_lock.json) preceded the held-out batch. The original Phase 2B evidence is used for audit, regression and design context. It is excluded from held-out effect estimates.
+Two development seeds per setting used a separate seed range. Preliminary development runs before the survey-arrival trigger and exact prefix forecasting update are retained in development_preliminary (file not included). The final development run and [protocol lock](results/protocol_lock.json) preceded the held-out batch. The original Phase 2B evidence is used for audit, regression and design context. It is excluded from held-out effect estimates.
 
 The design uses ten settings and disjoint seed ranges. It reproduces all six Phase 2B configurations with fresh seeds and adds zero initial reserves, more reserves with dense work, a six-grid region and limited service with shorter endurance. The default and strong heterogeneity settings each use 32 held-out missions. The other eight settings use 12 each. All seven operational policies run on each seed. The floor-zero sensitivity uses the same 12 held-out limited-service seeds as the primary one-standby G policy. The latter comparison keeps current-retirement priority in both arms.
 
@@ -10,4 +10,4 @@ For each setting and cohort, the analysis resamples matched mission seeds 4,000 
 
 Productive utilization is survey seconds divided by the available physical fleet's time budget through the deadline-capped end of survey. Flight energy includes recovery. Proactive and mandatory launches are distinct events from the same owned fleet. The proximity audit uses the Phase 2A 10 m threshold over simultaneous positive-duration horizontal legs. Deconfliction is outside the simulated eligibility test.
 
-The per-seed mission rows and [paired intervals](results/raw/paired_intervals.csv) report effects, dispersions and win/loss/tie counts. [Summary rows](results/summary.csv) include the mission and opportunity counts for each setting. Intervals for secondary endpoints and multiple policy comparisons are descriptive.
+The per-seed mission rows and paired intervals (file not included) report effects, dispersions and win/loss/tie counts. [Summary rows](results/summary.csv) include the mission and opportunity counts for each setting. Intervals for secondary endpoints and multiple policy comparisons are descriptive.

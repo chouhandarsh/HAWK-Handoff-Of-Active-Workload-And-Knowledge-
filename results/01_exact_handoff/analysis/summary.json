@@ -1,0 +1,251 @@
+{
+  "primary": {
+    "policy": "P3",
+    "comparator": "P1",
+    "events": 8,
+    "matched_rows": 96,
+    "map50_pp": 0.10021441943601159,
+    "map50_pp_lo": -0.004302027794793799,
+    "map50_pp_hi": 0.23559950861369003,
+    "map50_95_pp": 0.04606389786976532,
+    "map50_95_pp_lo": -0.0036261522863420648,
+    "map50_95_pp_hi": 0.09829254656873243
+  },
+  "outcome": {
+    "scenario": "main",
+    "policy": "P3",
+    "comparator": "P1",
+    "events": 8,
+    "matched_rows": 96,
+    "beneficial": 0.17708333333333331,
+    "beneficial_lo": 0.010416666666666666,
+    "beneficial_hi": 0.41666666666666663,
+    "neutral": 0.8125,
+    "neutral_lo": 0.5833333333333334,
+    "neutral_hi": 0.9791666666666667,
+    "harmful": 0.010416666666666666,
+    "harmful_lo": 0.0,
+    "harmful_hi": 0.03125
+  },
+  "timing": {
+    "count": 384,
+    "prediction_tiles": 18048,
+    "detections": 1393357,
+    "bytes_min": 137633,
+    "bytes_max": 137825,
+    "serialize_ms": {
+      "median": 5.7818000000000005,
+      "p05": 1.543015,
+      "p95": 7.936274999999995
+    },
+    "load_ms": {
+      "median": 17.7881,
+      "p05": 4.369095000000001,
+      "p95": 25.839069999999985
+    },
+    "receiver_init_ms": {
+      "median": 2136.3364,
+      "p05": 555.148425,
+      "p95": 2617.8289099999997
+    }
+  },
+  "recovered": [
+    {
+      "policy": "P0",
+      "tolerance_pp": 0.05,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P0",
+      "tolerance_pp": 0.1,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P0",
+      "tolerance_pp": 0.25,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P1",
+      "tolerance_pp": 0.05,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 0.9479166666666667,
+      "cumulative_lo": 0.875,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.05208333333333326
+    },
+    {
+      "policy": "P1",
+      "tolerance_pp": 0.1,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P1",
+      "tolerance_pp": 0.25,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P2",
+      "tolerance_pp": 0.05,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P2",
+      "tolerance_pp": 0.1,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P2",
+      "tolerance_pp": 0.25,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P3",
+      "tolerance_pp": 0.05,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P3",
+      "tolerance_pp": 0.1,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    },
+    {
+      "policy": "P3",
+      "tolerance_pp": 0.25,
+      "offset": 16,
+      "events": 8,
+      "matched_rows": 96,
+      "cumulative": 1.0,
+      "cumulative_lo": 1.0,
+      "cumulative_hi": 1.0,
+      "unrecovered_fraction": 0.0
+    }
+  ],
+  "scenario_runs": 360,
+  "panel_states": 1744,
+  "survey_rows": 720,
+  "events": [
+    {
+      "event": "hurricane-florence",
+      "tiles": 34,
+      "boxes": 78,
+      "groups": 8
+    },
+    {
+      "event": "hurricane-harvey",
+      "tiles": 36,
+      "boxes": 572,
+      "groups": 8
+    },
+    {
+      "event": "hurricane-matthew",
+      "tiles": 40,
+      "boxes": 241,
+      "groups": 8
+    },
+    {
+      "event": "hurricane-michael",
+      "tiles": 76,
+      "boxes": 1618,
+      "groups": 8
+    },
+    {
+      "event": "mexico-earthquake",
+      "tiles": 40,
+      "boxes": 3795,
+      "groups": 8
+    },
+    {
+      "event": "midwest-flooding",
+      "tiles": 50,
+      "boxes": 175,
+      "groups": 8
+    },
+    {
+      "event": "palu-tsunami",
+      "tiles": 52,
+      "boxes": 3719,
+      "groups": 8
+    },
+    {
+      "event": "santa-rosa-wildfire",
+      "tiles": 48,
+      "boxes": 1266,
+      "groups": 8
+    }
+  ],
+  "source_adapter": "bc239856673d155634a775499699fdaf7a377f813f681389920dffc0a3a7e03b",
+  "base_state": "1ef911ff8431b3cb7134885d747720720442bbc03b6b281e73d90dd0f9070ec3",
+  "score_sha": {
+    "hurricane-florence": "b2f37f908bf799840bcfef98bf3150f0334dfbded9ab9b5deb8f93dbbef6dabc",
+    "hurricane-harvey": "9d83bfd5a6a8bf787f7e5fe27ed603f3ff378cc4fb44e0f9b37f521192a5a02f",
+    "hurricane-matthew": "02d94fac00bfd5f31546bcbc07fa5c86b1602f06899b11af33be02a419b3fb60",
+    "hurricane-michael": "fb12b2e63ae031ae7086c02658a21bdf21566be1b9265e0f9ad151a8bf52db4f",
+    "mexico-earthquake": "ae86114e1cda2f0452534cdfad4f0918f49f544ac7287f06d0fd9916a0c6329d",
+    "midwest-flooding": "cb3a9aced4ca3b908e2ea57a37f509708c6f01274664a8bf659d0f361446c662",
+    "palu-tsunami": "c0704e99c7c46f95de269e180a080f72f9512c2670cf52ef41f5c34dbb4d819b",
+    "santa-rosa-wildfire": "39d2bf47ba4176a39b26b7a22604a82af99f8ac0df573fac8743edded9293e13"
+  }
+}

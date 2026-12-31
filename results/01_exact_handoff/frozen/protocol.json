@@ -1,0 +1,100 @@
+{
+  "events": [
+    "hurricane-florence",
+    "hurricane-harvey",
+    "hurricane-matthew",
+    "hurricane-michael",
+    "mexico-earthquake",
+    "midwest-flooding",
+    "palu-tsunami",
+    "santa-rosa-wildfire"
+  ],
+  "policies": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "seeds": [
+    1729,
+    2718,
+    31415
+  ],
+  "scenarios": {
+    "main": {
+      "interval": 16,
+      "configurations": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "milestones": [
+        4,
+        8,
+        12,
+        16
+      ]
+    },
+    "short": {
+      "interval": 8,
+      "configurations": [
+        3
+      ],
+      "milestones": [
+        4,
+        8
+      ]
+    },
+    "long": {
+      "interval": 24,
+      "configurations": [
+        3
+      ],
+      "milestones": [
+        4,
+        8,
+        12,
+        20,
+        24
+      ]
+    }
+  },
+  "panel_groups": 8,
+  "recovery_tolerance_pp": [
+    0.05,
+    0.1,
+    0.25
+  ],
+  "primary_tolerance_pp": 0.1,
+  "neutral_tolerance_pp": 0.1,
+  "bootstrap_seed": 12017,
+  "bootstrap_reps": 10000,
+  "pins": {
+    "audit/xbd/parents.csv": "b0e00f9da8f74087910064905d924b148891ad04ab76c2c9819263d7ec7053f4",
+    "results/h1_audit/pixels.csv": "6d68bd77bf2ad5c74189858a61c0a1dc70f02f8567ea58e9a6a499dad2f345f2",
+    "results/h1_audit/acquisitions.csv": "570e4e03852cd8e023ff70dcf3ab125d10da2553ef83940dadfa5c78c629ec15",
+    "results/h1/locked_parents.csv": "1d33a4fbb12f897ce5296b5471c1ee4977ad5543db4b5ae3afa05aadf84f019b",
+    "results/transfer/splits/parents.csv": "2b9e883a00aad1a2f0f1b1668b2f3af5d0476e2633acbfbaf620aefbd0b9bd26",
+    "configs/03_similarity.yaml": "35b21e290adb7f04ed10f15d9ff5d389f5a741e6c8c22d9dbedd1c1b56e0593b",
+    "configs/04_transfer.yaml": "1bc6bf008189e77c62ce2e19cdaf114ae54ea4264362a52e96d1a72f1ec57b0e",
+    "configs/05_source.yaml": "212f6ad5f722a21695768f09d311dd431c1cd28dbd1b9fc475636b46a72a99af",
+    "configs/06_tta.yaml": "71529beec5d2a932688e69a0a8e331d42d259166969986886fd10166226c87d6",
+    "scripts/03_similarity.py": "608d803bd09acabad9edda39171e6efd00eb0cda3239be6e9bd7b034ccc23992",
+    "scripts/04_transfer_splits.py": "c7f826dfbc582feaca616936875dd98ae0f82e3670b1ccd115fdb2d0443ffb64",
+    "scripts/kaho_similarity.py": "03f6a51fc1c706383ed3902c4b729002e1c2da2a11e73f1188a637afa6238c13",
+    "scripts/kaho_source.py": "2c1c785f843f9e38306b4fe24cd2fec3a24f7c001a6dc4883b257058219935c4",
+    "scripts/kaho_tta.py": "485088920f9a2216400c03fc86e395b1afdd6f04eb23a6c3db4378d1597ad087",
+    "scripts/07_transfer.py": "8a50c17ccbb2c0917c390a92e109d05a69cb21211bc6ae3d27d71bb4628bea25",
+    "scripts/07_bootstrap.py": "48e28141680da7a06fc120ee0e89c3d694c47a56e790eea796205389d5d7f410",
+    "checkpoints/source_building.pt": "18d02b0ab323a887bf497f8c7e248f592132b37f6191aedd98df35c801e3062b",
+    "checkpoints/tta/source_stats.pt": "d7c5f697f4b1da8c256889d43cad1d09656651ee9587343aca9dd1d384da4d73",
+    "mission-planner/experiments/hawk_knowledge_continuity_v1/frozen/images.json": "18b3e937ce937147eb326bc1132d572d1d983d8ea2f37d7afe99b8a8223f333d",
+    "mission-planner/experiments/hawk_knowledge_continuity_v1/frozen/orders.csv": "37972b580f2c0fa25d160301cf2d20fa75e8bdf3430f2fd4f618fc9567a3c0e0",
+    "mission-planner/experiments/hawk_knowledge_continuity_v1/frozen/eligibility.csv": "e693e0d43dd29959f10ec80ade6cdd17081214809b6cff854c9377b026fa1b7e",
+    "mission-planner/experiments/hawk_knowledge_continuity_v1/frozen/label_hashes.json": "0139dbe78c6047aeeb37f08b27e9a782a4559e08545113b87f99c0f632954b9c"
+  },
+  "previous_replay_required": true,
+  "confirmatory_unit": "event"
+}

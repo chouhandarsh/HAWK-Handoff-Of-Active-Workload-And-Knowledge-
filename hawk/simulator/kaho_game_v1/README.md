@@ -28,6 +28,6 @@ Run the same commands again to resume unfinished batches. `results/raw/jobs/` co
 | Equation and method audit | [GAME_FORMULATION_AUDIT.md](GAME_FORMULATION_AUDIT.md), [THEOREM_VERIFICATION.md](THEOREM_VERIFICATION.md) |
 | Study design and boundaries | [CONTROLLED_EXPERIMENTS.md](CONTROLLED_EXPERIMENTS.md), [STATISTICAL_ANALYSIS.md](STATISTICAL_ANALYSIS.md), [LIMITATIONS.md](LIMITATIONS.md) |
 | Frozen parameters and implementation | [protocol](configs/protocol.yaml), [freeze record](results/protocol_lock.json), [source](src/) |
-| Mission aggregation and statistical intervals | [summary.csv](results/summary.csv), [paired statistics](results/raw/paired_statistics.csv) |
+| Mission aggregation and statistical intervals | [summary.csv](results/summary.csv), paired statistics (file not included) |
 | Equilibria and changes | [equilibria.csv](results/equilibria.csv), [convergence.csv](results/convergence.csv) |
 | Data and figures | [raw evidence](results/raw/), [vector PDFs and 600 DPI PNGs](results/figures/) |

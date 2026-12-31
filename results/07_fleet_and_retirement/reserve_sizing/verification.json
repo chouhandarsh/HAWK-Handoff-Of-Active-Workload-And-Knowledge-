@@ -1,0 +1,20 @@
+{
+  "aggregate_checks": [
+    "full",
+    "work_pct",
+    "no_shortage",
+    "energy_j",
+    "violations",
+    "requests"
+  ],
+  "exact_replays": 787,
+  "reconciled": {
+    "cases": 101100,
+    "events": 18826201,
+    "finished": "2026-12-21T13:43:06.081194+00:00",
+    "jobs": 2700,
+    "wall_s": 66.46937589999288,
+    "workers": 5
+  },
+  "reversals": 16
+}
