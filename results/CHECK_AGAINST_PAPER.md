@@ -300,4 +300,34 @@ Made by `python experiments/rebuild_tables.py --save`. *Paper* is the printed va
 | Real checkpoint size and final helper rule: HAWK over DARP, CBBA, no knowledge | 1.16, 1.58, 1.86 | 1.16, 1.58, 1.86 | ok |
 | The same: handoff added to DARP | 0.85 | 0.85 | ok |
 
-**252 values equal, 1 known differences, 0 other differences.**
+## More numbers from the text
+
+| Value | Paper | Rebuilt | |
+|---|---|---|---|
+| xBD: cold starts that match at once (tolerance 0.10) | 92 of 96 | 92 of 96 | ok |
+| Mild motion blur, held-out: gain and jackknife interval | +5.43 [3.95,6.91] | +5.43 [3.95,6.91] | ok |
+| Clean images after recovery at the published rate | +0.09 | +0.09 | ok |
+| COCO: worst mismatched knowledge | -1.33 | -1.33 | ok |
+| Strong blur knowledge under mild blur; the reverse | 4.89; 0.87 | 4.89; 0.87 | ok |
+| Spearman of score and gain, mismatched pairs | 0.28 | 0.28 | ok |
+| Matching checkpoint withheld: receivers that lose accuracy | 2 | 2 | ok |
+| First drone study, unmodified images: source, change | 16.04, -3.29 [-3.94, -2.59] | 16.04, -3.29 [-3.94, -2.59] | ok |
+| Drone images, matching checkpoint withheld: best one found; frost gets | 5 of 7; snow_3 -2.90 | 5 of 7; snow_3 -2.90 | ok |
+| Brightness: best knowledge | frost_3 | frost_3 | ok |
+| Fog videos: gain across orders; score after 1,000 images | 1.06 to 1.29; 5.05 | 1.06 to 1.29; 5.05 | ok |
+| Fog knowledge on day images of the same dataset | +0.66 | +0.66 | ok |
+| Fog videos: replacement after 400 images, handoff and cold start | 3.82, 2.79 | 3.82, 2.79 | ok |
+| Haze: day, matching and night knowledge | +0.62, +0.06, -1.00 | +0.62, +0.06, -1.00 | ok |
+| Real conditions: matching checkpoint selected | 15 of 15 | 15 of 15 | ok |
+| Game with reserves equals the one-pass greedy rule in all scenarios | 10 of 10 | 10 of 10 | ok |
+| Labelled test objects; test images | 73,973; 1,610 | 73,973; 1,610 | ok |
+| Drone images: training, development, held-out | 4,101; 548; 1,610 | 4,101; 548; 1,610 | ok |
+| Fig. architecture: objects, found without and with knowledge | 60, 22, 37 | 60, 22, 37 | ok |
+| Fig. architecture: scores of blur, frost and fog knowledge in fog | 0.57, 0.60, 0.91 | 0.57, 0.60, 0.91 | ok |
+| HAWK over DARP and CBBA, relative: 60 and 90 minutes | 5%, 7%; 9%, 12% | 5%, 7%; 9%, 12% | ok |
+| Handoff added to DARP: 60 minutes; 90 minutes | 1.09 [+1.07,+1.12]; 1.81 | 1.09 [+1.07,+1.12]; 1.81 | ok |
+| False alarms per cell: HAWK, DARP, CBBA, static | 3.2, 2.9, 2.9, 2.9 | 3.2, 2.9, 2.9, 2.9 | ok |
+| HAWK over no knowledge, relative | 8% | 8% | ok |
+| Real checkpoint size: intervals for DARP, CBBA, no knowledge, DARP with handoff | 1.09-1.24, 1.50-1.65, 1.81-1.90, 0.82-0.89 | 1.09-1.24, 1.50-1.65, 1.81-1.90, 0.82-0.89 | ok |
+
+**277 values equal, 1 known differences, 0 other differences.**

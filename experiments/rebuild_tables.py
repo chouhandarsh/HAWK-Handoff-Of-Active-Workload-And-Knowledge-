@@ -356,7 +356,90 @@ def text_numbers():
     return out
 
 
-PARTS = dict(knowledge_value=knowledge_value, heldout_value=heldout_value, drone_gain=drone_gain, real=real, parameters=parameters, fleet_requirement=fleet_requirement, mission=mission, survey=survey, text_numbers=text_numbers)
+def more_text_numbers():
+    """More numbers from the text"""
+    import numpy as np
+    from scipy.stats import spearmanr
+    out = []
+
+    def add(label, paper, got):
+        out.append((label, paper, got))
+    r = [x for x in table(RES / "01_exact_handoff/analysis/recovery_curve.csv") if (x["policy"], x["tolerance_pp"], x["offset"]) == ("P1", "0.1", "0")][0]
+    add("xBD: cold starts that match at once (tolerance 0.10)", "92 of 96", f"{round(float(r['cumulative']) * int(r['matched_rows']))} of {r['matched_rows']}")
+    r = [x for x in load("02_knowledge_value/analysis/paired_intervals.json") if (x["phase"], x["condition"], x["panel"]) == ("confirm", "motion_blur_1", "target")][0]
+    add("Mild motion blur, held-out: gain and jackknife interval", "+5.43 [3.95,6.91]", f"{r['gain_pp']:+.2f} [{r['lo_pp']:.2f},{r['hi_pp']:.2f}]")
+    add("Clean images after recovery at the published rate", "+0.09", f"{load('02_knowledge_value/held_out_run/summary.json')['C']['0.001']['clean']:+.2f}")
+    g, k = defaultdict(list), defaultdict(list)
+    for r in (x for x in load("04_compatibility/cross_environment/held_out/matrix.json")["rows"] if "K" in x):
+        g[r["donor"], r["receiver"]].append(r["gain"])
+        k[r["donor"], r["receiver"]].append(r["K"])
+    g, k = {x: mean(v) for x, v in g.items()}, {x: mean(v) for x, v in k.items()}
+    bad = [x for x in g if x[0] != x[1]]
+    add("COCO: worst mismatched knowledge", "-1.33", f"{min(g[x] for x in bad):.2f}")
+    add("Strong blur knowledge under mild blur; the reverse", "4.89; 0.87", f"{g['motion_blur_5', 'motion_blur_1']:.2f}; {g['motion_blur_1', 'motion_blur_5']:.2f}")
+    add("Spearman of score and gain, mismatched pairs", "0.28", f"{spearmanr([k[x] for x in bad], [g[x] for x in bad]).statistic:.2f}")
+    b = load("02_knowledge_value/held_out_run/summary.json")["B"]["policies"]["loo_highest_K"]
+    add("Matching checkpoint withheld: receivers that lose accuracy", "2", str(sum(v < 0 for v in b)))
+    x = (RES / "05_drone_images/first_study/RESULTS.md").read_text(encoding="utf8")
+    r = [c.strip() for c in x[x.index("## Held-out gains"):].split("| natural |")[1].split("\n")[0].split("|")]
+    add("First drone study, unmodified images: source, change", "16.04, -3.29 [-3.94, -2.59]", f"{r[0]}, {r[2]} {r[3]}")
+    N = ["clean", "fog_3", "contrast_3", "frost_3", "motion_blur_3", "snow_3", "brightness_3"]
+    AB = {s: load(f"05_drone_images/main/results/ab_{s}.json") for s in SEEDS}
+    K = load("05_drone_images/main/results/hawk_score.json")
+    G = {(d, r): mean(AB[s][f"{d}|{r}"] for s in SEEDS) for d in N for r in N}
+    S = {(d, r): mean(K[s][f"{d}|{r}"] for s in SEEDS) for d in N for r in N}
+    pick = {r: max((d for d in N if d != r), key=lambda d: S[d, r]) for r in N}
+    best = {r: max((d for d in N if d != r), key=lambda d: G[d, r]) for r in N}
+    add("Drone images, matching checkpoint withheld: best one found; frost gets", "5 of 7; snow_3 -2.90", f"{sum(pick[r] == best[r] for r in N)} of 7; {pick['frost_3']} {G[pick['frost_3'], 'frost_3']:.2f}")
+    add("Brightness: best knowledge", "frost_3", max(N, key=lambda d: G[d, "brightness_3"]))
+    F = load("06_real_conditions/fog_videos/results/fog.json")
+    H = load("06_real_conditions/haze/results/fog.json")
+    W = load("06_real_conditions/night/results/night.json")
+    d = [F[s]["fog"][-1] - F[s]["fog"][0] for s in SEEDS]
+    add("Fog videos: gain across orders; score after 1,000 images", "1.06 to 1.29; 5.05", f"{min(d):.2f} to {max(d):.2f}; {mean(F[s]['fog'][-1] for s in SEEDS):.2f}")
+    add("Fog knowledge on day images of the same dataset", "+0.66", f"{mean(F[s]['fog_on_day'] - F[s]['day'][0] for s in SEEDS):+.2f}")
+    add("Fog videos: replacement after 400 images, handoff and cold start", "3.82, 2.79", f"{mean(F[s]['handoff'][-1] for s in SEEDS):.2f}, {mean(F[s]['recovery'][-1] for s in SEEDS):.2f}")
+    add("Haze: day, matching and night knowledge", "+0.62, +0.06, -1.00", ", ".join(f"{mean(v):+.2f}" for v in ([H[s]["day_on_fog"] - H[s]["fog"][0] for s in SEEDS], [H[s]["fog"][-1] - H[s]["fog"][0] for s in SEEDS], [H[s]["night_on_fog"] - H[s]["fog"][0] for s in SEEDS])))
+    right = 0
+    for name, a in (("fog_videos/results/fog_score.json", "fog"), ("night/results/night_score.json", "night")):
+        q = load("06_real_conditions/" + name)
+        right += sum(q[s][f"{r}|{r}"] > max(q[s][f"{a}|day"] if r == "day" else q[s][f"day|{a}"], 0) for s in SEEDS for r in (a, "day"))
+    q = load("06_real_conditions/haze/results/fog_report.json")["score"]
+    right += sum(max(q[s], key=q[s].get) == "fog" for s in SEEDS)
+    add("Real conditions: matching checkpoint selected", "15 of 15", f"{right} of 15")
+    j = {(r["setting"], r["policy"]): r for r in table(SIM / "kaho_joint_game_v1/results/summary.csv") if r["split"] == "evaluation"}
+    sets = sorted({x[0] for x in j})
+    add("Game with reserves equals the one-pass greedy rule in all scenarios", "10 of 10", f"{sum(j[x, 'F']['completed_pct_mean'] == j[x, 'G']['completed_pct_mean'] for x in sets)} of {len(sets)}")
+    q = load("05_drone_images/main/quality/quality.json")
+    add("Labelled test objects; test images", "73,973; 1,610", f"{q['objects']:,}; {q['images']:,}")
+    q = load("05_drone_images/main/frozen/images.json")
+    add("Drone images: training, development, held-out", "4,101; 548; 1,610", f"{len(q['source']):,}; {len(q['dev_panel'])}; {len(q['confirm_panel']):,}")
+    e = load("05_drone_images/main/photo_example/found_per_photo.json")["300014"]
+    add("Fig. architecture: objects, found without and with knowledge", "60, 22, 37", ", ".join(map(str, e[:3])))
+    add("Fig. architecture: scores of blur, frost and fog knowledge in fog", "0.57, 0.60, 0.91", ", ".join(f"{K['1729'][f'{d}|fog_3']:.2f}" for d in ("motion_blur_3", "frost_3", "fog_3")))
+    J = load("10_survey_methods/results_final.json")
+    pct = lambda st, a: f"{100 * J[f'{st}|{a}']['diff'][0] / J[f'{st}|{a}']['found']:.0f}%"
+    add("HAWK over DARP and CBBA, relative: 60 and 90 minutes", "5%, 7%; 9%, 12%", f"{pct('short', 'DARP')}, {pct('short', 'CBBA')}; {pct('default', 'DARP')}, {pct('default', 'CBBA')}")
+    sys.path[:0] = [str(ROOT / "hawk/baselines"), str(ROOT / "experiments/10_survey_methods"), str(ROOT / "experiments/09_objects_found")]
+    import base as B
+    rows = defaultdict(list)
+    for r in B.F.unpack(RES / "10_survey_methods/rows_final.zst"):
+        rows[r["setting"], r["arm"], r["seed"]].append(100 * r["found"])
+    seeds = sorted({x[2] for x in rows})
+    d = {st: np.array([mean(rows[st, "DARP + knowledge handoff", s]) - mean(rows[st, "DARP", s]) for s in seeds]) for st in ("short", "default")}
+    boot = d["short"][np.random.default_rng(20261227).integers(0, len(seeds), (10000, len(seeds)))].mean(1)
+    add("Handoff added to DARP: 60 minutes; 90 minutes", "1.09 [+1.07,+1.12]; 1.81", f"{d['short'].mean():.2f} [{np.quantile(boot, .025):+.2f},{np.quantile(boot, .975):+.2f}]; {d['default'].mean():.2f}")
+    add("False alarms per cell: HAWK, DARP, CBBA, static", "3.2, 2.9, 2.9, 2.9", ", ".join(f"{J['short|' + a]['fa']:.1f}" for a in ("HAWK", "DARP", "CBBA", "Static")))
+    C = {(r["setting"], r["case"], r["arm"]): r for r in load("09_objects_found/confirm_final.json")}["short", "weather", "Field-only help, start from zero"]
+    add("HAWK over no knowledge, relative", "8%", f"{100 * C['diff'][0] / C['found']:.0f}%")
+    x = (RES / "09_objects_found/real_size_check/RESULTS.txt").read_text(encoding="utf8")
+    conf, short = x[x.index("## f_conf"):x.index("## f_short")], x[x.index("## f_short"):x.index("## f_long")]
+    iv = lambda text, key: re.search(re.escape(key) + r" \S+ \[\+?([\d.]+), \+?([\d.]+)\]", text).groups()
+    add("Real checkpoint size: intervals for DARP, CBBA, no knowledge, DARP with handoff", "1.09-1.24, 1.50-1.65, 1.81-1.90, 0.82-0.89", ", ".join("-".join(iv(*z)) for z in ((short, "final HAWK minus DARP"), (short, "final HAWK minus CBBA"), (conf, "final HAWK minus COLD"), (short, "DARP+handoff(real) minus DARP"))))
+    return out
+
+
+PARTS = dict(knowledge_value=knowledge_value, heldout_value=heldout_value, drone_gain=drone_gain, real=real, parameters=parameters, fleet_requirement=fleet_requirement, mission=mission, survey=survey, text_numbers=text_numbers, more_text_numbers=more_text_numbers)
 # Differences that are known and explained in RESULTS_MAP.md
 KNOWN = {"Motion blur 1: Source"}
 

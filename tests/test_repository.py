@@ -8,7 +8,7 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parents[1]
 LOCKED = "docs/protocols/locked_mission_tests/mission_quality/mission.py", "hawk/simulator/kaho_final_external_validation_v1/design_lock.json", "docs/protocols/07_fleet_and_retirement/cbba_comparison/design_lock.json"      # fixed before the tests, so their paths stay
 TEXT = {".py", ".md", ".json", ".csv", ".yaml", ".yml", ".txt", ".cff", ".sh", ".patch", ".html", ".toml", ".cfg", ".sha256", ""}
-PRIVATE = {"Windows user folder": r"[A-Za-z]:[\\/]+Users[\\/]+(?!<user>)\w", "home folder": r"/home/(?!<user>)\w+/", "fixed drive path": r"(?<![\w%])[C-H]:[\\/]{1,2}(?:IITP|Pytorch|knowledge)", "email": r"[\w.+-]+@(?:gmail|outlook|yahoo|hotmail|iitp)\.", "key": r"(?:ghp_|github_pat_|hf_|sk-)[A-Za-z0-9]{20}|-----BEGIN [A-Z ]*PRIVATE KEY"}
+PRIVATE = {"Windows user folder": r"[A-Za-z]:[\\/]+Users[\\/]+(?!<user>)\w", "home folder": r"/home/(?!<user>)\w+/", "fixed drive path": r"(?<![\w%])[C-H]:[\\/]{1,2}(?:IITP|Pytorch|knowledge)", "email": r"@(?:gmail|outlook|yahoo|hotmail|iitp)\.", "key": r"(?:ghp_|github_pat_|hf_|sk-)[A-Za-z0-9]{20}|-----BEGIN [A-Z ]*PRIVATE KEY"}
 
 
 def files():
