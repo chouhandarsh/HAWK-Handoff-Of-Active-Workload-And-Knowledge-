@@ -1,0 +1,20 @@
+# Detector experiments (01, 02, 04, 05, 06). Python 3.10, Linux or WSL, NVIDIA GPU.
+# Install PyTorch first:
+#   pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu128
+# Then this file, then the code of Yoo et al. (see REPRODUCE.md).
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.9
+opencv-python-headless==4.6.0.66
+pycocotools==2.0.11
+imagecorruptions==1.1.2
+fvcore==0.1.5.post20221221
+iopath==0.1.9
+omegaconf==2.2.3
+hydra-core==1.2.0
+black==22.3.0
+wandb==0.31.3
+pillow==12.3.0
+PyYAML==6.0.4
+# Only for experiment 01 (xBD, YOLOv8s). Licence: AGPL-3.0. The stored runs used torch 2.14.0.
+# ultralytics==8.4.233

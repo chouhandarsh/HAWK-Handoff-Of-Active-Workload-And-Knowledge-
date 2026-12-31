@@ -1,0 +1,67 @@
+[
+  {
+    "matched": 61,
+    "seed": 3200000,
+    "setting": "default"
+  },
+  {
+    "matched": 61,
+    "seed": 3202000,
+    "setting": "heterogeneous"
+  },
+  {
+    "matched": 60,
+    "seed": 3204000,
+    "setting": "mixed"
+  },
+  {
+    "matched": 60,
+    "seed": 3206000,
+    "setting": "clustered"
+  },
+  {
+    "matched": 58,
+    "seed": 3208000,
+    "setting": "low"
+  },
+  {
+    "matched": 62,
+    "seed": 3210000,
+    "setting": "high"
+  },
+  {
+    "matched": 61,
+    "seed": 3212000,
+    "setting": "short"
+  },
+  {
+    "matched": 56,
+    "seed": 3214000,
+    "setting": "long"
+  },
+  {
+    "matched": 64,
+    "seed": 3216000,
+    "setting": "limited"
+  },
+  {
+    "matched": 64,
+    "seed": 3218000,
+    "setting": "endurance20"
+  },
+  {
+    "matched": 57,
+    "seed": 3220000,
+    "setting": "endurance40"
+  },
+  {
+    "matched": 61,
+    "seed": 3222000,
+    "setting": "edge"
+  },
+  {
+    "matched": 62,
+    "seed": 3224000,
+    "setting": "corner"
+  }
+]

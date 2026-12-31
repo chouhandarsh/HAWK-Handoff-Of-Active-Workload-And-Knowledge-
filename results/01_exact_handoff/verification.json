@@ -1,0 +1,53 @@
+{
+  "replay_arrays": 1542,
+  "replay_scoring_rows": 66,
+  "event_rescore_hashes": {
+    "hurricane-florence": "b2f37f908bf799840bcfef98bf3150f0334dfbded9ab9b5deb8f93dbbef6dabc",
+    "hurricane-harvey": "9d83bfd5a6a8bf787f7e5fe27ed603f3ff378cc4fb44e0f9b37f521192a5a02f",
+    "hurricane-matthew": "02d94fac00bfd5f31546bcbc07fa5c86b1602f06899b11af33be02a419b3fb60",
+    "hurricane-michael": "fb12b2e63ae031ae7086c02658a21bdf21566be1b9265e0f9ad151a8bf52db4f",
+    "mexico-earthquake": "ae86114e1cda2f0452534cdfad4f0918f49f544ac7287f06d0fd9916a0c6329d",
+    "midwest-flooding": "cb3a9aced4ca3b908e2ea57a37f509708c6f01274664a8bf659d0f361446c662",
+    "palu-tsunami": "c0704e99c7c46f95de269e180a080f72f9512c2670cf52ef41f5c34dbb4d819b",
+    "santa-rosa-wildfire": "39d2bf47ba4176a39b26b7a22604a82af99f8ac0df573fac8743edded9293e13"
+  },
+  "protocol_sha256": "bff84d46eb362dbc65b57b2c46be4986bf19e0fa9714f1d2839d67db34b04143",
+  "raw_environment_sha256": "93e738e1233ee9e1093dda0676853117eb8aab334e6cb95c6ef97de68e70dd17",
+  "figure_artifacts": {
+    "figures/fig01_ap50_trajectory.csv": "fe11623ebab8ab44af7224b010011a9e8024adcb1eb3164ede76137363ad3087",
+    "figures/fig01_ap50_trajectory.pdf": "2f21f6c7d0587f4dae89dcc427e96aff5123c0c276c25100ba308efc86020cb0",
+    "figures/fig01_ap50_trajectory.png": "066029ca6020b983cea1b1400e12454a9ed4a7c415a6ef5e1b461bb39564b4b2",
+    "figures/fig02_ap5095_trajectory.csv": "fe11623ebab8ab44af7224b010011a9e8024adcb1eb3164ede76137363ad3087",
+    "figures/fig02_ap5095_trajectory.pdf": "ad9b55f8b0a247ba2c68741e013326a1ad05dc044b4f083f55e36b4b2db583ea",
+    "figures/fig02_ap5095_trajectory.png": "4f80f73e484edcdc10abc2eae0c8d2fa6c93482e669a5585de9b3c100414cf22",
+    "figures/fig03_immediate_handoff_change.csv": "7972c35948a5e353d676e190d7fc6c01057781220c83d9d2266485b94f7be3da",
+    "figures/fig03_immediate_handoff_change.pdf": "effb0a5aa44063be546938b933c3680ef730292b59b8e0f005220cc888095ab2",
+    "figures/fig03_immediate_handoff_change.png": "760e7702a851e876ca5d556616b7a614731871a4d0bd98865c6f31c0f2cb5ed7",
+    "figures/fig04_gain_by_recovery_offset.csv": "824a1b6f409c8505a043a58b60757b143d83167f18f79d0ac3396a1b7be2bf29",
+    "figures/fig04_gain_by_recovery_offset.pdf": "6dc2847d735d6b213d0dc475f13dbd78c167979b6258d1cd26326dc678980d18",
+    "figures/fig04_gain_by_recovery_offset.png": "c398b05e2755d51d9fa4b9add9db52b60181a01033187236d3cac2dc433cccb9",
+    "figures/fig05_recovery_and_censoring.csv": "3ef3b8946c2408d11b4c327070e934c573b8f5d446818ea75862d49250bee303",
+    "figures/fig05_recovery_and_censoring.pdf": "1e60b190b6e907c6d2cbd8693511307ab854898dc9c7e3da2cce4c0807311669",
+    "figures/fig05_recovery_and_censoring.png": "dd95e04359c57781895829c70419b9e45d9bcb03ad6f42589e6bea3bdef66495",
+    "figures/fig06_eventwise_primary_effect.csv": "e19614d5d13465fcdf23606c84334a95aaca257e1c673701e6b6525a893b04b3",
+    "figures/fig06_eventwise_primary_effect.pdf": "7dfe918c4f5a0d3f4ad7c4f6876ea89c5064d0603fdf167e1b7f16488c207956",
+    "figures/fig06_eventwise_primary_effect.png": "1bb9eb2bc7621b8eafddcc6588355a3cee4ced9b06ec93aa95d46bb313753f34",
+    "figures/fig07_mission_average.csv": "d570f0c38e46751c87568af3f7422f642908d9f794f546912cb717472c7fb89e",
+    "figures/fig07_mission_average.pdf": "76890a166184ae8868b570c0b338486cd67ba38fc97b5660a6b7f55fa6c4d011",
+    "figures/fig07_mission_average.png": "835cd9f908b9f57791094952b466e9cca6d187c3e432de00fee87056b4f86455"
+  },
+  "source_files": {
+    "analyze.py": "6595022caeb5c3031dbd39900a1de1188fc24dee1f8128f711f5b343eb6c8212",
+    "common.py": "3cfce885458249ab81c40a91a50ee8dbad4101be40cc5cf344a24c260ebd7b08",
+    "figures.py": "1d6dbb2b84d9381232eb3b4c90f5fb4cc764fc8888a503503c67905dce50fb8c",
+    "freeze.py": "45f0a25ddf8bd2f0725edbccf80c20decfc451b3e848779bddc37f1bf5087cc0",
+    "prepare_truth.py": "15093c01303e6458cf44f5e2ebace845154489188abf1f71168a1897db3e8040",
+    "replay.py": "b276e8f4f44be3512f0801e22403d30c3a5289504b78ec7d33cf92961a35308f",
+    "report.py": "bdbb90a2f3e9f69f661160d356dbe294946b4e61ce4f7eb63c58ca65444e14f2",
+    "run.py": "f1df1db69a7a33eaffef3c2ad9a068f3f26c5e7fd3ddb19d9a4fb84a478530d8",
+    "score.py": "3fd48f085db61ea505a1657f5a3bed764810a1afbf49075288cdb1714842fafc",
+    "verify_ap.py": "ab4a7078b6e10a1fcf862b49221f85ed91a7cf64e2acceba264a289c926c78c5"
+  },
+  "physical_replacements": 768,
+  "verified_transfers": 384
+}

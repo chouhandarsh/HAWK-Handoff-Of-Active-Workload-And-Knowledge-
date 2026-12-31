@@ -1,0 +1,305 @@
+{
+  "passed": true,
+  "images": [
+    {
+      "condition": "fog_1",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "9373e4dcd25904d3c9bf690253c887be492030c0233adafa08377214059f9a93"
+    },
+    {
+      "condition": "fog_5",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "2fcfdfe5432fffe17c6c9b6e566d3eb1a9184c7a2691ce4a0d3e3b1db31845c0"
+    },
+    {
+      "condition": "snow_1",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "7ec454ddad7c261d7f7b16bec4580cfe57fdceb42f42560cf55ef6770da98506"
+    },
+    {
+      "condition": "snow_5",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "9bfc1619637ec726a1a4ade2cbb76e4671b47db761e959817f3af3e646affae3"
+    },
+    {
+      "condition": "frost_1",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "1d0c8c23ea845c65fb84c307ae9f2fbedc75f8c1095277763d72c15aa2afe836"
+    },
+    {
+      "condition": "frost_5",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "3d829457df54485bf2d30ab2f7f1d0d83ecb5eeae7a0f05bdce2600fad887cb3"
+    },
+    {
+      "condition": "brightness_1",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "c20dc2d2146cd7e8fa64b51f8b81a14306d07c31baf203722c01245f7068f021"
+    },
+    {
+      "condition": "brightness_5",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "cef56d04c397ab014adcf012db4293a732e723c569fd8c5a9fbd9285b45c21cf"
+    },
+    {
+      "condition": "motion_blur_1",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "9c73a4f7ab010ef75f1bb43e72ad251aad55a3c49462643154751757b01d96f5"
+    },
+    {
+      "condition": "motion_blur_5",
+      "image_id": 402765,
+      "shape": [
+        375,
+        500,
+        3
+      ],
+      "sha256": "1c8877de8e5660d19eedf53597c76fdf12332afa2f1a623cabdbaf40b5458da7"
+    },
+    {
+      "condition": "fog_1",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "0ed80fbafe9f6429a3adfd99d91373023f8d0d87caae3060a54c6034958638c9"
+    },
+    {
+      "condition": "fog_5",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "d37431a47fc85c28a5a897bdd598d50b722773695965b4a5cf38d6c6ce64e687"
+    },
+    {
+      "condition": "snow_1",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "5a27f5c5c9d948e6ee8119da2ad51da6723655b9b65216607fe231e8d7e54647"
+    },
+    {
+      "condition": "snow_5",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "d34864f0106e2f1e0c4df5390a952b0da35e5963900646961757651501b2b232"
+    },
+    {
+      "condition": "frost_1",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "7c76f2713efdde9271058f751289b0e611ff68a59312ba152490c1825235ff48"
+    },
+    {
+      "condition": "frost_5",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "31bdf67283024175e58b79bfe50c7e519359ffb01ca9c17e53d789adf4d250a4"
+    },
+    {
+      "condition": "brightness_1",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "eee8171becb00ad4b1ce76828f5e55f207208b093026efab5b09257e0c50169d"
+    },
+    {
+      "condition": "brightness_5",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "2bc3b9fa030846b5276a1d1194681341feb51a3e5da6a38af45a97eb15e00f0c"
+    },
+    {
+      "condition": "motion_blur_1",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "67b6649f454d7f72a8ccd7a3c150f802bc0e0f80e0f1d7fd1fa3754aed2320f5"
+    },
+    {
+      "condition": "motion_blur_5",
+      "image_id": 465549,
+      "shape": [
+        428,
+        640,
+        3
+      ],
+      "sha256": "a14844b1455b1fe3d4b2e998fd4fc59cd39b77b851e14b1a726bda9e87a10460"
+    },
+    {
+      "condition": "fog_1",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "69daf241c1fe10220a96f4303c9b49312c70c44a62abb20caffb623a6d42823c"
+    },
+    {
+      "condition": "fog_5",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "a55eae1d9466c735d996bf5510bf23e659d90347b2eaca9ff3e9701870e1a599"
+    },
+    {
+      "condition": "snow_1",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "4063fac5a156c800aab2f333a115ff9ebbf6712166e1863edc30f925d31aea5a"
+    },
+    {
+      "condition": "snow_5",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "1ca4971bb281dde04bcdc20192969eee4cca7537671d54a25ac130af752fcb66"
+    },
+    {
+      "condition": "frost_1",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "36eddb2c6212d85b867a1d26641af8d8d100bba860080bc595b97f57c843ccc9"
+    },
+    {
+      "condition": "frost_5",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "42584bb0bef3ffde1e9fd4071919f57c22a2ea982663cbf861a17adece9c85dd"
+    },
+    {
+      "condition": "brightness_1",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "668df7227dd7fdccdf22450295c1f0aacfdf52b5e09e75644371d6fa4d80dcac"
+    },
+    {
+      "condition": "brightness_5",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "861741f16cb48b9566cfcb8bf9a9a05cc17b93eb4cfd855cac0fa66d2bbc18be"
+    },
+    {
+      "condition": "motion_blur_1",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "83a3cacb1239a1bd8fa690d491a244b79b64fa9aedadc78e29f7d0bcd9de9b80"
+    },
+    {
+      "condition": "motion_blur_5",
+      "image_id": 57672,
+      "shape": [
+        480,
+        640,
+        3
+      ],
+      "sha256": "42a3bdbd7bc96a0672643c267ba2d242571249e29ed786ec5ce911f07c444b21"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "certificates": 105,
+  "independently_reconciled": 24000,
+  "minima": {
+    "A": 14,
+    "CBBA": 12,
+    "E": 13,
+    "F": 13,
+    "G": 12,
+    "Max": 13,
+    "greedy": 12
+  },
+  "raw_sha256": "ce214447b9ea5576bb6054e840fba953513f1c9972d82635f4c87d7a24c3d299",
+  "rows": 84000,
+  "violations": 0
+}

@@ -1,0 +1,15 @@
+{
+  "fields": [
+    "work_pct",
+    "full",
+    "energy_j",
+    "violations",
+    "shortage_episodes",
+    "jain",
+    "interruption_s"
+  ],
+  "figures": 6,
+  "groups": 1200,
+  "raw": 382500,
+  "sha256": "ee2278ab1de17b1a737875cf130490f5b748fa7569486e5741dd25398ec8a95d"
+}

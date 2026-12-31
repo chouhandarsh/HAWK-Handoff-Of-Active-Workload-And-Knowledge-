@@ -1,0 +1,14 @@
+{
+  "n": 16,
+  "updates": 4,
+  "wall_s": 130.58316733499998,
+  "device_s": 140.16391455078124,
+  "peak": 7132180992,
+  "bytes": 867875,
+  "serialize_ms": 44.087869999998475,
+  "load_verify_ms": 111.24408699998867,
+  "adapter_l2": 0.00537923164665699,
+  "changed_adapter_elements": 211229,
+  "payload_sha256": "ccf072912cab79b39f18df2582fc98b531c039d076da9b653eb8f72e78917376",
+  "predictions_sha256": "96380a009388c881463fe90b09f62dfecd12b11657ffc862109e6f30e2011a96"
+}

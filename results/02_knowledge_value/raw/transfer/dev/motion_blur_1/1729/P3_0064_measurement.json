@@ -1,0 +1,20 @@
+{
+  "policy": "P3",
+  "n": 64,
+  "wall_s": 27.756176263003,
+  "device_s": 26.949017547607422,
+  "updates": 32,
+  "peak": 4404580352,
+  "predictions_sha256": "01ef03d337b5da29ff54f0cfe428914947628ba4d351d5408526979f00e8498d",
+  "init_ms": 7048.658769999747,
+  "restore_ms": 78.57171300202026,
+  "payload_bytes": 867875,
+  "serialize_ms": 16.05222699799924,
+  "exact_restore": true,
+  "inherited_optimizer": false,
+  "estimated_link_seconds": {
+    "1": 6.943,
+    "10": 0.6943,
+    "100": 0.06943
+  }
+}

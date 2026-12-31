@@ -1,0 +1,7 @@
+{
+  "freeze_sha256": "bff84d46eb362dbc65b57b2c46be4986bf19e0fa9714f1d2839d67db34b04143",
+  "torch": "2.14.0+cu132",
+  "ultralytics": "8.4.233",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "numpy": "2.2.6"
+}

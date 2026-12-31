@@ -1,0 +1,10 @@
+{
+ "utc": "2026-12-27T06:33:13.334009+00:00",
+ "sha256": {
+  "mission.py": "35fcb84d56d8a2a1486ec1d6fdafb3d3ed9a226544151a28e05beec03e98babb",
+  "confirm.py": "7aa5aaad7315f31f75aac39b4293b0ed71eb3b859db9ea008f600473c520ed7d",
+  "quality.json": "a77c36bc27e67c4548f9b34835194dce68f541c0ee725358d98bb29b0e72ad36",
+  "score.json": "b745fa3feeba5638f618ade4babfc63efe224864dbc646433228ed70d6f509ce",
+  "PREREGISTRATION_CONFIRM.md": "f8d777d85ce61f2294c58c07f1f33f6002668bfe188bc65fd37f51ebab3b32e6"
+ }
+}

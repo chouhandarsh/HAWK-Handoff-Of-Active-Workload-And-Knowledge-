@@ -1,0 +1,308 @@
+{
+  "changes": {
+    "clustered": {
+      "buildings": {
+        "layout": "clustered"
+      }
+    },
+    "corner": {
+      "base_m": [
+        0,
+        0
+      ]
+    },
+    "default": {},
+    "edge": {
+      "base_m": [
+        0,
+        1000
+      ]
+    },
+    "endurance20": {
+      "endurance_s": 1200
+    },
+    "endurance40": {
+      "endurance_s": 2400
+    },
+    "heterogeneous": {
+      "buildings": {
+        "layout": "mixed",
+        "mixed_multipliers": [
+          2.4,
+          0.04,
+          0.09,
+          1.6
+        ]
+      }
+    },
+    "high": {
+      "buildings": {
+        "density_per_km2": 1000
+      }
+    },
+    "limited": {
+      "service": {
+        "charge_s": 1200,
+        "chargers": 1,
+        "spare_packs": 1,
+        "swap_bays": 1,
+        "swap_s": 900
+      }
+    },
+    "long": {
+      "deadline_s": 7200
+    },
+    "low": {
+      "buildings": {
+        "density_per_km2": 200
+      }
+    },
+    "low_long": {
+      "buildings": {
+        "density_per_km2": 200
+      },
+      "deadline_s": 7200
+    },
+    "mixed": {
+      "buildings": {
+        "layout": "mixed"
+      }
+    },
+    "moderate": {
+      "buildings": {
+        "density_per_km2": 400
+      }
+    },
+    "nine": {
+      "area_m": [
+        1800,
+        1800
+      ],
+      "base_m": [
+        900,
+        900
+      ],
+      "grid_shape": [
+        3,
+        3
+      ]
+    },
+    "rate05": {},
+    "rate20": {},
+    "short": {
+      "deadline_s": 3600
+    },
+    "six": {
+      "area_m": [
+        3000,
+        2000
+      ],
+      "base_m": [
+        1500,
+        1000
+      ],
+      "grid_shape": [
+        3,
+        2
+      ],
+      "initial_active": 6,
+      "physical_fleet": 9
+    },
+    "very_low": {
+      "buildings": {
+        "density_per_km2": 100
+      }
+    }
+  },
+  "design": {
+    "bootstrap": 7000100,
+    "confirmation": 800,
+    "dev_base": 7100000,
+    "development": 6,
+    "eval_base": 7200000,
+    "extras": [
+      1,
+      2,
+      4
+    ],
+    "integration_sha256": "a68221704e165a16de5c3c27fda4dedb3931aa9af1e6931251a337fe35460b33",
+    "phase": 7,
+    "primary": [
+      "default",
+      "low",
+      "high",
+      "short",
+      "long"
+    ],
+    "protected": 1,
+    "secondary": 100,
+    "settings": [
+      "default",
+      "heterogeneous",
+      "low",
+      "high",
+      "mixed",
+      "clustered",
+      "short",
+      "long",
+      "limited",
+      "endurance20",
+      "endurance40",
+      "six",
+      "rate05",
+      "rate20",
+      "low_long",
+      "moderate"
+    ],
+    "stride": 2000,
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "phase0": {
+    "airborne_wait_s": 0,
+    "along_overlap": 0.2,
+    "area_m": [
+      2000,
+      2000
+    ],
+    "base_m": [
+      1000,
+      1000
+    ],
+    "buildings": {
+      "cluster_sigma_m": 160,
+      "clusters": 6,
+      "density_per_km2": 600,
+      "followup_probability": 0.08,
+      "layout": "uniform",
+      "mixed_multipliers": [
+        0.35,
+        0.75,
+        1.25,
+        1.65
+      ],
+      "uniform_fraction": 0.2
+    },
+    "camera_footprint_m": [
+      100,
+      100
+    ],
+    "cross_overlap": 0.2,
+    "deadline_s": 5400,
+    "endurance_s": 1800,
+    "grid_shape": [
+      2,
+      2
+    ],
+    "initial_active": 4,
+    "master_seed": 12210,
+    "observation_dwell_s": 5,
+    "physical_fleet": 6,
+    "pilots": {
+      "replicates": 30,
+      "settings": {
+        "clustered": {
+          "buildings": {
+            "layout": "clustered"
+          }
+        },
+        "deadline_120": {
+          "deadline_s": 7200
+        },
+        "deadline_30": {
+          "deadline_s": 1800
+        },
+        "deadline_60": {
+          "deadline_s": 3600
+        },
+        "default": {},
+        "direct_charge": {
+          "service": {
+            "mode": "charge"
+          }
+        },
+        "endurance_20": {
+          "endurance_s": 1200
+        },
+        "endurance_40": {
+          "endurance_s": 2400
+        },
+        "fleet_04": {
+          "physical_fleet": 4
+        },
+        "fleet_05": {
+          "physical_fleet": 5
+        },
+        "fleet_07": {
+          "physical_fleet": 7
+        },
+        "high_work": {
+          "buildings": {
+            "density_per_km2": 1000
+          }
+        },
+        "low_work": {
+          "buildings": {
+            "density_per_km2": 200
+          }
+        },
+        "mixed": {
+          "buildings": {
+            "layout": "mixed"
+          }
+        },
+        "service_05": {
+          "service": {
+            "charge_s": 300,
+            "swap_s": 300
+          }
+        },
+        "service_20": {
+          "service": {
+            "charge_s": 1200,
+            "swap_s": 1200
+          }
+        }
+      }
+    },
+    "power_w": {
+      "communication": 160,
+      "hover": 150,
+      "survey": 150,
+      "travel": 180,
+      "turn": 150,
+      "waiting": 150
+    },
+    "safety_fraction": 0.2,
+    "service": {
+      "charge_s": 600,
+      "chargers": 2,
+      "mode": "swap",
+      "spare_packs": 2,
+      "swap_bays": 2,
+      "swap_s": 600,
+      "turnaround_s": 0
+    },
+    "status_report_s": 0,
+    "survey_speed_mps": 5,
+    "travel_speed_mps": 10,
+    "turn_90_s": 2
+  },
+  "transfer": {
+    "median_ms": {
+      "deserialize_ms": 1.9940499999999999,
+      "full_deserialize_ms": 46.8485,
+      "full_serialize_ms": 207.73945,
+      "package_total_ms": 6.74465,
+      "restore_ms": 2.77535,
+      "serialize_ms": 2.10975
+    },
+    "sizes": {
+      "full_bytes": 44872481,
+      "payload_bytes": 137825
+    }
+  }
+}

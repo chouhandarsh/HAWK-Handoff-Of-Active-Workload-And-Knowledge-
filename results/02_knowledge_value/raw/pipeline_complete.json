@@ -1,0 +1,11 @@
+{
+  "completed": true,
+  "failed_diagnostics": [
+    {
+      "variant": "swin",
+      "exit_code": 1
+    }
+  ],
+  "selected_condition": "motion_blur_1",
+  "effective_batch": 2
+}

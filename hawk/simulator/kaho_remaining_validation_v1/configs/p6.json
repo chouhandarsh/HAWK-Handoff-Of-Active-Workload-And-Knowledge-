@@ -1,0 +1,44 @@
+{
+  "bootstrap": 6000100,
+  "confirmation": 100,
+  "dev_base": 6100000,
+  "development": 2,
+  "eval_base": 6200000,
+  "extras": [
+    1,
+    2,
+    4
+  ],
+  "integration_sha256": "a68221704e165a16de5c3c27fda4dedb3931aa9af1e6931251a337fe35460b33",
+  "phase": 6,
+  "primary": [
+    "default",
+    "heterogeneous"
+  ],
+  "protected": 1,
+  "secondary": 100,
+  "settings": [
+    "default",
+    "heterogeneous",
+    "low",
+    "high",
+    "mixed",
+    "clustered",
+    "short",
+    "long",
+    "limited",
+    "endurance20",
+    "endurance40",
+    "six",
+    "rate05",
+    "rate20",
+    "low_long",
+    "moderate"
+  ],
+  "stride": 2000,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ]
+}

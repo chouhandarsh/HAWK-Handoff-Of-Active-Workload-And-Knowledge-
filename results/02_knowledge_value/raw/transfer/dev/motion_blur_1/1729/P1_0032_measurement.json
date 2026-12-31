@@ -1,0 +1,15 @@
+{
+  "policy": "P1",
+  "n": 32,
+  "wall_s": 15.387341529003606,
+  "device_s": 15.026001190185546,
+  "updates": 16,
+  "peak": 4084157440,
+  "predictions_sha256": "a77e4b443a9cd9d5b6d915ca817fe233bb0b7cef36113b418eac531bb7a02dfd",
+  "init_ms": 7579.686479002703,
+  "restore_ms": 0.0,
+  "payload_bytes": 0,
+  "serialize_ms": 0.0,
+  "exact_restore": false,
+  "inherited_optimizer": false
+}

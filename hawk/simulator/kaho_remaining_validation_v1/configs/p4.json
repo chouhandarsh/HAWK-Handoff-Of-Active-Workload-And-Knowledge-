@@ -1,0 +1,35 @@
+{
+  "phase": 4,
+  "settings": [
+    "default",
+    "low",
+    "high",
+    "mixed",
+    "heterogeneous",
+    "clustered",
+    "short",
+    "endurance20",
+    "endurance40",
+    "six",
+    "nine"
+  ],
+  "primary": [
+    "default",
+    "heterogeneous"
+  ],
+  "development": 4,
+  "confirmation": 100,
+  "dev_base": 4100000,
+  "eval_base": 4200000,
+  "stride": 1000,
+  "bootstrap": 4100931,
+  "reserve": 2,
+  "exhaustive_limit": 13,
+  "offsets": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ]
+}

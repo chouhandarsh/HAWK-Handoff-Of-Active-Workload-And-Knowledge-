@@ -1,0 +1,49 @@
+{
+  "frozen_utc": "2026-12-21T13:41:58.984253+00:00",
+  "parameters": {
+    "dependencies": {
+      "PyYAML": "6.0.2",
+      "numpy": "2.3.5",
+      "orjson": "3.12.0",
+      "pandas": "3.0.6",
+      "scipy": "1.17.1",
+      "zstandard": "0.25.0"
+    },
+    "input_sha256": {
+      "mission-planner\\experiments\\kaho_mission_v1\\configs\\default.yaml": "329cfeff882e318a2d3ced1092db01b3ddaf07a1b5b7aecc546efd645c04e18f",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\EXPERIMENT_PROTOCOL.md": "ab17bc8efa9a8a78ceaff17f91d6ffc2af872d3513f0836f1e9bc98888310b73",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\MANUSCRIPT_EQUATION_MAPPING.md": "83c9906963dda711e9ea9916aba41c67af66be791fe031a5d8ebdef9cd45fe83",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\configs\\p3.json": "657c9eb13b11f80b52937e3e7446522ff111cda3e74a9b1c189e72e556a1789c",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\configs\\scenarios.json": "56b2f981dd869b74acb9024b57bad4cf85411829c4ab1c616e5b2c57090d9fae",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\src\\campaign.py": "54bc38d3139bbd564bc5d80a236f56f362fe2094eafa28261d7bca79e39005d1",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\src\\dispatch.py": "d4fce1ecdd553088b13f5681b653e0a100d4711f909ca417b2388638647cfb29",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\src\\inference.py": "3eea4655505bb53f33e98abc053ab83dc9aeb3712d52e5155d7b5a48d18b4ae3",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\src\\reconcile.py": "3f3cb13395d2981aa0ebcffa84c1572de88d7fccb85552eebd40bed6fc6ea89a",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\src\\reserve.py": "b904b76b16b68e87a6d2972b592f7ff579287d96a34ca456bbeb3db6337a7e5d",
+      "mission-planner\\experiments\\kaho_remaining_validation_v1\\src\\terrain.py": "8868ac7164c8f91d6ba3072e63bca6f9c2517f2572b462374afb992f1756f7c2",
+      "results\\knowledge_transfer\\summary.json": "6b7d4e8e6796bc2bc4940946dc23680800fc234ae52681649c9ade3946d6ac07",
+      "results\\knowledge_transfer\\timing.csv": "f267622cede503b0b2e78af822539444732e37af06311c016f7ee84d4c5b8b39"
+    },
+    "phase0": {
+      "base_station.py": "292ae31552df0eb2456d63cf308da93fd2702027735f3256572e2847a8938a8e",
+      "battery.py": "7b316a74e458c7d505e4fb3afb845592d8f79c9fcbd3c1674339fc462a7a92af",
+      "cells.py": "3c71a51e8039af14fc9c95c59fc8f468d36f5c97d829aafe7ef95b6f31e11d61",
+      "config.py": "a13552fe1952fc5eea40ba5423b41a66a01030342b8bc62eb15d0a876ae3151d",
+      "controls.py": "d1c31bee5852ecc63ab930c246fb8241b6e596c538de2cda8525c672ab2b6dc3",
+      "event_log.py": "15f36c3c13364f53999a42d3b38d0dad6d29484bd8fa61ea2fea6b4b3f02b5ec",
+      "geography.py": "8c2965be30606c8592378284eab1cbc6483959a74626d11257ab37f0718030cf",
+      "grids.py": "069dc03032a8c4a518d47ca4665fec0602584580411edfefbc6235b0579181ea",
+      "metrics.py": "8d193046ed399357f64f03214c160da377ae80597a5124d267fd261fee20b34b",
+      "mission.py": "20c0cbaf3b73af61df852e9c6cea6059ba753ec7c1c6fef0c61c8b9999d0cf4d",
+      "routes.py": "a7294706cb852c9529014d5625d43ae60f6cbfd87eeba109bd461323861ba5fb",
+      "run.py": "f171ff409d678a0d5fb11681b330ca9ce028ea9ad2fdfd13246dfa1a168dfbc0",
+      "servicing.py": "2aaec4c3736b93ff734bada60fd5fdaaba78cafbe2994ac2d7238b27f9731bef",
+      "uav.py": "536f81cbd117bd7da007e722b37ac95aa6ee4dadcfed546750a881a9e044e57e"
+    },
+    "pilot_sha256": {
+      "development\\complete.json": "7ab6a57ccda69d5cbc9d74b9525bc928266162b94b941d081cfc0a7288557637",
+      "development\\estimates.json": "eb2f3956ec7169a0b6a34f0b7588d9581d85071da902953939b8bf2362c83eb9"
+    },
+    "python": "3.11.9"
+  }
+}

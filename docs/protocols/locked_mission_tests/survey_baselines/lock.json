@@ -1,0 +1,11 @@
+{
+ "base.py": "f3366e6e601e84d9fb5ae4f49d24039145863814ad8dd0351d360d0d5c9ce4af",
+ "final.py": "284f801b5e9d4c6186a3c0d618781a62f24bdcf3fb440c7bfae57c11a2ad72e6",
+ "tuned.json": "28375a83e8221ab29ae92982ee02b9ff7ffd8fd2d75494d038f8f2bfa52ac196",
+ "layouts.json": "0da367d36798788aae4f3319ff51baa5377eeaf54a67bb631de85aafa346bc16",
+ "PREREGISTRATION.md": "bbcb10e568c2794964206d5c56f1547f97cad5cdc2b94497f3078b327ea7aa75",
+ "../darp_code/darp.py": "1e15ff712f41a47656b50a7179344c3f9545ebe7a5658896dc96c8274de4830a",
+ "../mission_quality/mission.py": "35fcb84d56d8a2a1486ec1d6fdafb3d3ed9a226544151a28e05beec03e98babb",
+ "../mission_quality/quality.json": "a77c36bc27e67c4548f9b34835194dce68f541c0ee725358d98bb29b0e72ad36",
+ "../mission_quality/score.json": "b745fa3feeba5638f618ade4babfc63efe224864dbc646433228ed70d6f509ce"
+}

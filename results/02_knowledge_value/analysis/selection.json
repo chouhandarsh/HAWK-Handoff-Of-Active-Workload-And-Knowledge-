@@ -1,0 +1,33 @@
+{
+  "target_pp": 1.0,
+  "ranked": [
+    {
+      "condition": "motion_blur_1",
+      "order_index": 10,
+      "gain_512_pp": 4.131568345766006,
+      "gain_1000_pp": 5.374725486901255
+    },
+    {
+      "condition": "frost_5",
+      "order_index": 7,
+      "gain_512_pp": 1.1450741736128514,
+      "gain_1000_pp": 3.0837714677602683
+    },
+    {
+      "condition": "motion_blur_5",
+      "order_index": 11,
+      "gain_512_pp": 1.6035383160213896,
+      "gain_1000_pp": 2.964960966865712
+    },
+    {
+      "condition": "snow_1",
+      "order_index": 4,
+      "gain_512_pp": 1.1907785634906485,
+      "gain_1000_pp": 1.6833231278426197
+    }
+  ],
+  "need_development_orders": [],
+  "unscreened": [],
+  "selected": "motion_blur_1",
+  "frozen_selection_ready": true
+}

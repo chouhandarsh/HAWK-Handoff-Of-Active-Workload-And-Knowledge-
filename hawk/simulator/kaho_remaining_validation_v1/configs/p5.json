@@ -1,0 +1,33 @@
+{
+  "phase": 5,
+  "settings": [
+    "default",
+    "heterogeneous",
+    "low",
+    "high",
+    "mixed",
+    "clustered"
+  ],
+  "primary": [
+    "default",
+    "heterogeneous"
+  ],
+  "confirmation": 100,
+  "secondary": 100,
+  "development": 2,
+  "dev_base": 5100000,
+  "eval_base": 5200000,
+  "stride": 2000,
+  "bootstrap": 5000100,
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "extras": [
+    1,
+    2,
+    4
+  ],
+  "protected": 1
+}

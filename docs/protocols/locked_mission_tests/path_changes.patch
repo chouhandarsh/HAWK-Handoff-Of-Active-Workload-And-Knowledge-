@@ -1,0 +1,47 @@
+--- docs/protocols/locked_mission_tests/mission_quality/mission.py
++++ experiments/09_objects_found/mission.py
+@@ -7,2 +7,2 @@
+-H = Path(__file__).resolve().parent
+-sys.path.insert(0, r"D:\IITP\kaho\mission-planner\experiments\kaho_final_external_validation_v1")
++CODE = Path(__file__).resolve().parent; REPO = CODE.parents[1]; H = REPO / "results/09_objects_found"; LOCK = REPO / "docs/protocols/locked_mission_tests/mission_quality"
++sys.path.insert(0, str(REPO / "hawk/simulator/kaho_final_external_validation_v1"))
+@@ -95,2 +95,2 @@
+-        lock = json.load(open(H / "lock.json"))
+-        for f, d in lock["sha256"].items(): assert hashlib.sha256((H / f).read_bytes()).hexdigest() == d, f
++        lock = json.load(open(LOCK / "lock.json"))
++        for f, d in lock["sha256"].items(): assert hashlib.sha256((LOCK / f).read_bytes()).hexdigest() == d, f
+--- docs/protocols/locked_mission_tests/mission_quality/confirm.py
++++ experiments/09_objects_found/confirm.py
+@@ -5 +5 @@
+-sys.path.insert(0, str(M.H))      # an archived simulator file is also called mission.py; workers copy this path
++sys.path.insert(0, str(M.CODE))      # an archived simulator file is also called mission.py; workers copy this path
+@@ -30 +30 @@
+-        for f, h in json.load(open(M.H / "lock_confirm.json"))["sha256"].items(): assert hashlib.sha256((M.H / f).read_bytes()).hexdigest() == h, f
++        for f, h in json.load(open(M.LOCK / "lock_confirm.json"))["sha256"].items(): assert hashlib.sha256((M.LOCK / f).read_bytes()).hexdigest() == h, f
+--- docs/protocols/locked_mission_tests/helper_share/share.py
++++ experiments/09_objects_found/share.py
+@@ -4 +4 @@
+-H = Path(__file__).resolve().parent; sys.path.insert(0, str(H.parent/"mission_quality"))
++CODE = Path(__file__).resolve().parent; H = CODE.parents[1]/"results/09_objects_found/helper_rule"; sys.path.insert(0, str(CODE))
+@@ -6 +6 @@
+-sys.path.insert(0, str(M.H)); assert hasattr(M, "SCORE")
++sys.path.insert(0, str(M.CODE)); assert hasattr(M, "SCORE")
+--- docs/protocols/locked_mission_tests/survey_baselines/base.py
++++ hawk/baselines/base.py
+@@ -6,2 +6,2 @@
+-H = Path(__file__).resolve().parent; sys.path.insert(0, str(H.parent/"mission_quality")); import mission as M
+-sys.path.insert(0, str(H)); sys.path.insert(0, str(H.parent/"mission_quality"))
++HERE = Path(__file__).resolve().parent; REPO = HERE.parents[1]; H = REPO/"results/10_survey_methods"; Q = REPO/"experiments/09_objects_found"; sys.path.insert(0, str(Q)); import mission as M
++sys.path.insert(0, str(HERE)); sys.path.insert(0, str(Q))
+@@ -14 +14 @@
+-    s = importlib.util.spec_from_file_location("darp_authors", H.parent/"darp_code/darp.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m.DARP
++    s = importlib.util.spec_from_file_location("darp_authors", HERE/"external/darp.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m.DARP
+--- docs/protocols/locked_mission_tests/survey_baselines/final.py
++++ experiments/10_survey_methods/final.py
+@@ -1 +1 @@
+-import base as B, json, sys, hashlib, time; from concurrent.futures import ProcessPoolExecutor
++import json, sys, hashlib, time; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[2]/"hawk/baselines")); import base as B; from concurrent.futures import ProcessPoolExecutor
+@@ -34 +34,2 @@
+-        for f, h in json.load(open(H/"lock.json")).items(): assert hashlib.sha256((H/f).resolve().read_bytes()).hexdigest() == h, f
++        LOCK = B.REPO/"docs/protocols/locked_mission_tests/survey_baselines"
++        for f, h in json.load(open(LOCK/"lock.json")).items(): assert hashlib.sha256((B.HERE/"external/darp.py" if f.endswith("darp.py") else LOCK/f).resolve().read_bytes()).hexdigest() == h, f

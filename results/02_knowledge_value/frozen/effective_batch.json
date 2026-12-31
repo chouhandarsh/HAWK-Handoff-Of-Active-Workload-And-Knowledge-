@@ -1,0 +1,22 @@
+{
+  "batch": 2,
+  "trials": [
+    {
+      "batch": 4,
+      "peak_bytes": 8297916928,
+      "available_before": 7405043712,
+      "total_device_bytes": 8546484224,
+      "passed": false,
+      "note": "512 MiB minimum headroom"
+    },
+    {
+      "batch": 2,
+      "peak_bytes": 4583017984,
+      "available_before": 7405043712,
+      "total_device_bytes": 8546484224,
+      "passed": true,
+      "note": "512 MiB minimum headroom"
+    }
+  ],
+  "decision_scope": "preflight memory and no AP"
+}

@@ -1,0 +1,4 @@
+metric,seconds,images,evidence
+Acquisition wall time,464.4198640996663,1000,held_out_maturity
+Serialize adapter,0.024989489000290632,1000,held_out_maturity
+Decode and restore,0.13422148733313102,1000,held_out_maturity

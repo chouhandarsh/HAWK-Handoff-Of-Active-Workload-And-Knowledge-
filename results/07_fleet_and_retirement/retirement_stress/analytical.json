@@ -1,0 +1,17 @@
+{
+  "boundary": 36,
+  "decision_mismatches": 0,
+  "failures": 0,
+  "max_absolute_residual": {
+    "next_j_residual": 5.820766091346741e-11,
+    "now_j_residual": 5.820766091346741e-11,
+    "percentage_residual": 4.263256414560601e-14,
+    "preservation_j_residual": 1.8189894035458565e-12,
+    "reserve_j_residual": 0.0,
+    "return_j_residual": 2.9103830456733704e-11,
+    "serialize_j_residual": 0.0,
+    "tx_j_residual": 0.0,
+    "wire_s_residual": 0.0
+  },
+  "randomized": 12000
+}

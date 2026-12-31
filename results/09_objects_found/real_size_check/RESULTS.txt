@@ -1,0 +1,46 @@
+
+## f_conf 200 maps
+  OLD|orig               28.45
+  SHARE_FROZEN|orig      28.52
+  OLD|real               28.15
+  SHARE_FROZEN|real      28.21
+  COLD                   26.36
+  final HAWK minus published HAWK -0.24 [-0.27, -0.21]
+  size effect alone (old rule) -0.30 [-0.33, -0.28]
+  final HAWK minus COLD +1.86 [+1.81, +1.90] relative +7.0%
+
+## f_short 200 maps
+  OLD|orig               28.45
+  SHARE_FROZEN|orig      28.51
+  DARP+handoff|orig      28.16
+  OLD|real               28.15
+  SHARE_FROZEN|real      28.23
+  DARP+handoff|real      27.92
+  DARP                   27.07
+  CBBA                   26.65
+  Static                 26.10
+  final HAWK minus published HAWK -0.22 [-0.25, -0.19]
+  size effect alone (old rule) -0.29 [-0.32, -0.26]
+  final HAWK minus DARP +1.16 [+1.09, +1.24] relative +4.3%
+  final HAWK minus CBBA +1.58 [+1.50, +1.65] relative +5.9%
+  final HAWK minus Static +2.13 [+2.06, +2.19] relative +8.1%
+  final HAWK minus DARP+handoff(real) +0.31 [+0.23, +0.38]
+  DARP+handoff(real) minus DARP +0.85 [+0.82, +0.89]
+
+## f_long 200 maps
+  OLD|orig               33.12
+  SHARE_FROZEN|orig      33.19
+  DARP+handoff|orig      32.23
+  OLD|real               32.98
+  SHARE_FROZEN|real      33.06
+  DARP+handoff|real      32.06
+  DARP                   30.42
+  CBBA                   29.66
+  Static                 30.43
+  final HAWK minus published HAWK -0.06 [-0.08, -0.05]
+  size effect alone (old rule) -0.14 [-0.15, -0.12]
+  final HAWK minus DARP +2.64 [+2.59, +2.69] relative +8.7%
+  final HAWK minus CBBA +3.40 [+3.34, +3.45] relative +11.5%
+  final HAWK minus Static +2.63 [+2.58, +2.68] relative +8.6%
+  final HAWK minus DARP+handoff(real) +1.00 [+0.94, +1.06]
+  DARP+handoff(real) minus DARP +1.64 [+1.61, +1.67]

@@ -1,0 +1,9 @@
+{
+ "qualified": [],
+ "held_out": [
+  "clean",
+  "motion_blur_5"
+ ],
+ "handoff_condition": null,
+ "gate_passed": false
+}

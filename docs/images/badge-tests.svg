@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="22" role="img" aria-label="tests: passed locally">
+<title>tests: passed locally</title>
+<clipPath id="r"><rect width="140" height="22" rx="5"/></clipPath>
+<g clip-path="url(#r)"><rect width="46" height="22" fill="#3d444d"/><rect x="46" width="94" height="22" fill="#1d65b8"/></g>
+<g fill="#fff" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12"><text x="23.0" y="15.2">tests</text><text x="93.0" y="15.2">passed locally</text></g>
+</svg>
