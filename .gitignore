@@ -11,4 +11,6 @@ hawk/simulator/**/runs/
 .cache/
 __pycache__/
 *.pyc
+.venv/
+venv/
 .pytest_cache/
